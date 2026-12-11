@@ -1,0 +1,23 @@
+
+TOKEN ZIPPER - COMPRESSION REPORT
+=================================
+
+Original extracted characters: 58,638
+Final compressed characters: 57,941
+
+Original tokens: 25,899
+Final representation tokens: 25,795
+
+Tokens saved: 104
+Token reduction: 0.40%
+
+Dictionary entries: 21
+
+Whitespace normalization: DISABLED
+Word repetition compression: ENABLED
+Phrase compression: ENABLED
+Character substring compression: ENABLED
+
+Exact reconstruction: PASS
+
+=================================

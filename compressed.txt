@@ -1,0 +1,3070 @@
+TZ1
+Decode: expand D codes in P, in reverse D order. Each D line is code<TAB>text.
+D
+^	-~--
+`	- - -
+¡	_________ _
+¤	 b~ Code
+¦	_ _ _
+¨	 e._
+¬	classmate
+¯	e.d 
+´	the.
+¶	. . . . . .
+¸	 eee
+¿	e., 
+×	 Corn 
+÷	he. 
+˚	-· -
+˜	 a. 
+˝	 o. 
+̀	__ 1
+́	 e_ 
+̂	 2. 
+̃	Cop~
+P
+Pas Chapters
+
+| Intoduction to Python
+{41 What is. python ?
+
+| 42. Feattres of ei 1-5
+13 Applications oF python
+
+Miacia Ha all
+
+—|1°5_ First python program
+
+|̂_|Modules, Comment and Pi
+| tan 6-4
+
+—
+._|Variables Data Types keywords 2 Operators
+181 Variables in otfian t
+| 8-4-4 Tdentifier in oo 10-20
+|8:2 Data Tpes in i on
+
+8-3 keywor in puthon
+184 Operadars In kn
+
+oa
+
+IO!
+
+4. | Lgl Dickonary, set, Tple f Tipe. Conversion | 21- 25
+Dickonary.
+set
+
+Ji ‘
+“
+| i
+: q
+| i!
+
+
+elo _____|Page No.
+— ae
+L 5- [Flow Corrtro| 4 3 _ [26-33 +s
+| (5a TP-elge olakment
+
+53 elif statement
+5:4 Nested if statement
+
+fa Shin = doin and’ splittin
+Tbe Soe con en
+SRR aol ‘no -formattin —
+
+LOOPS 7 “
+| 6:{_ While loo oF We
+ego bar to = .
+| —6 6°3 For ai <. ——vt _
+
+. = ‘ ——
+
+cot wa -—_ ee. 48> 46
+veal ing ‘in_puthon._ a
+
+_ ng. pa
+
+-
+
+a |
+
+- =
+
+| =
+
+SS SL AS LT A TT
+
+
+Funclions |
+
+8-1 Funchons ia gn =
+84 sais ah of , function calling
+8% Return
+i ay Scope. of 0 F variables
+—-
+| SF File Hondlin
+— ll Trhodualion to file Input [output 52- 54
+
+3: Opening and closing files
+
+9:3 Reading and writing text files
+
+g4 Herking with binary files.
+
+9:5 Emception handlin ing in file Operations:
+
+O Object Oriented Programming (O08)
+
+4 ars Thtroduchon 0 oe in python 55 — 56
+102 classes and aby
+
+0-3 Conshuclors and destructors
+
+—6"4 Inheritance and. Polymorphism
+
+lo'5 Encapsu lat on and i
+
+tq hidin
+10-6 Method avin th ti sadlng
+
+_| Exception Handling
+)\-{ eels i, Exception handling
+1:2 Exception Land ling bch hanistn 59-6}
+8 Handling Multiple exceptions
+11-4 Custorn Exeplion
+
+115 Error Handling shadeaies
+
+ail
+
+ae a re SS eS ee ee es Sas aes,
+—" j
+
+-$t-No
+
+—
+
+Q.
+
+_ | Inhrodu
+{15-2 Pattern matching with re’ module
+
+chaptens Page No
+Advanced data chucures
+
+2-1 Lists G2 — 68
+IR-2 sels
+
+2:3 Dictionaries
+
+R°4 slacks and queues (Using Lists)
+
+Funchonal Programming ail ite GO is
+I3-| Map , Filter and Yeduce
+I3°2 Lambda and Anonymous Functions
+
+Working with files and directories
+
+M41 File W/o Operations (Binary Files) 74-8
+4-2 Divectony Manipulation
+
+4-3 Working with 'OsV and JSON Files
+
+Requlay Expressions |
+ction to requldy Expression | 82-84
+
+I5-3 Common. regular Expression Patterns
+
+clits develeoment cath python
+
+6-1 Introduction to web development 85-3l
+l6-Q Building I'he Web Applications with
+
+Flask and Django
+
+Data Analysis and Visuolizetion |
+
+I7-1 NumPy and Pandas for Data | 92~lol
+man! ulation
+
+I7-2 Matp otlib and Seabor n -
+
+f elanemate m
+
+‘st t Page No:
+aSt:No chap ey 4 No.
+̀8 {Machine learning and Al vay
+| I81 Introductian. to Machine learning ik —_ *
+| 182 Using libraries like ecikit- learn | 1&-|fo
+| dnd Tensorflow cee | 26 Aen eie
+aa Ig3 Simple Machine. learning example ik
+
+
+{| Sou Ci
+
+|
+
+| Keadabilicy:— Fythonis _s Sl sae i. ae
+| e making i+ easy edinners._cind experienced praqr—
+
+| RS plici:kt i= Python _em hasixas simp! icite —and_dvaids_complex
+| ntax_,making ite Iai Soe teat cx RO pared tol
+
+| ao ragramming _| dnquage:
+
+L 2a SS
+
+eee
+
+smic typingPuthon _is_dynamicall typed ,. meaning youd’ l
+eect to_explicitly declare variable. pes a
+
+
+—e
+
+¬
+
+Semen: ————— mane
+
+\\,
+
+: a Oh Snag ara iD
+
+Ie 9 CJ lo U Ss
+
+in_ imple nentina om
+
+Ne (g@ACasié
+
+capahbi lites in CI FHeren dlomdin. ele eb daevelaPpmen
+data dna ind macine learning -
+as Dt 5 S A = a
+Pyprereq INdtU/e » oxova\_)& one Oa lage.,Mmednina
+
+eveioObpbmelmn CUGIE IGS OQF ts)
+
+ye nerd. 70 GQ SC DIATE amp Ilo
+
+nz Cara ian (nb tie i- P )O GD) 80 ] iD mate. u aeD
+( Ee ee
+
+
+¬
+
+D CNdO Gh
+
+QNd aie OQ
+
+: | y . +
+EE POMaTION Gh riptinag : —- tro- fread Ntax
+Bcd tapidud or 3 |
+D (ind rapiaq c ce iopme Give Olce 9
+‘
+=. | COummMarion Gna si J coOmMmmMOan Cq TO
+ask O CLS naTa bod Na ela SUSTEM
+
+| A dministravon :
+
+in O Puth an ONOU NPS C STE
+
+
+a
+emma ndh Se ete
+pele MN!
+
+ie
+
+8?
+
+E al
+—j* Visit ´ ara ‘eial_Pythorr website. Sea
+— -Dounlead the, pulhon_ installer - that thal_malchas -yaur_system. mi
+
+___||_uirement 1: ews ee Metal
+___ 3 On_+th e. Pulhon Releases fort ndou._pag 5 let The e lin is
+—for_the latest Puthon_2. aise Ele
+__—4:Scroll_down_and choose. either the" Windows x86 -64_ Installer’
+or 64-bit or the "Windows x86 executable installer" for 32
+
+_~bil.¸ cs
+5: Run the downloaded installer_and follow the inshuctions to
+install_pythan_on_yout_blindawds system _________
+
+For_Linux_( specifically Ubunt
+
+ime Ee ae opto it Dp
+2.ftom ´ All soPhuaredro p=-down list bi
+
+than_9:7-%_and_doul
+_= Saar
+
+®
+OUTOIY)
+
+e]Uprelelm prog tam_is_an exeltin
+_4 aces mM  ——— ‘s_QaehieS _
+
+
+DIANNA HON
+
+
+§
+ao
+
+|
+|
+|
+|
+|
+
+i: Oe; ey
+Co [OMe
+
+PO 9 0 a a
+| yOmment We Tf Ib
+SRG, ay
+
+
+|
+|
+|
+
+GP Wind
+
+t B
+
+a DUT POSA EATEI Nd! Moouwie ap)
+aelifee HNC OChRAGE Nanadae ik
+Y OTTO DaCKo index):
+Ehlatelana 1 include. numpu for numevical compet
+
+‘
+Oragp
+
+1. Puan broatammels Nnemiselve, hey allo : re
+| met se. FuncHonalite
+| Acro nubtiple Droarams -
+| _ ee an Co “<q runcHon Ch O fa vidnie
+I ONG ome Ode Mar Cay\ De iMDo reg ONO ed iN Qme
+LP mon Ds Or Madcuia
+7 IE SS Oe 0 re Ee ee ee
+«12-2 Comments in Puthon
+ommerl irs in Non Ure eG TO )pyYo de YH IONATO
+
+
+pes of. commenks
+ig RG A¸
+
+neuter ee Se ES NG LETTE CLE STL WR EES SS
+
+1: Single -line. comments
+
+
+f , .
+OMMETMTS -
+
+a
+
+Mult —line. Comments .a
+
+10\Lfa ve Wa Oommen Oo meinp le
+
+Additio FUNC:
+
+| ‘ \ ; .
+1] LS Aah ‘on.
+| Delo Da wWpa me (S- IDPes DIG
+
+| are at tne PuThan ommun q dre
+| dya
+
+| Pip Makes ”) qj kage, Manade
+
+| and —_uninst ESE it helps OU
+
+
+VID, Uo on insta
+
+=
+
+| HmMmMang ‘a OU reIMING! =a
+i|
+
+i duscom
+
+O 0 cp, CHONG
+
+———
+
+
+¬
+
+Date
+Page
+
+ce) eS ee
+Variables, Lata —o DES
+
+-:) = a ee
+— Reymond spe tore
+a ee
+
+
+¬.
+Date
+
+Page A
+assianina__a_ne qlue. -to H . for instance :
+l
+| aqge=25
+ge=26 A Updatina the value ct age variable:
+u
+
+K=1bD
+xa xty # The value of 'X' will be 8.
+
+greeting ="Hello 4
+= n ri
+ame = ohn
+message = ateeting+ " "+name +H The value of ‘message!
+
+Ww
+
+
+¬.
+Date
+Page
+es
+—— sen
+
+Q name. Used to
+
+AMM. vith | MNoguiée ,.Or ANU OTHE
+Lien pial tp ident ie CoN pe Maa @
+eters (“both uppercase
+
+Dy orale OWJEL CaS’ @iké Gh)O
+
+|
+|
+Lan NC core :
+
+| OFKING 1 ID MUMON:
+
+. ® . 4 e . ‘
+US © 18} oO UT) COŜ= OCS PCAN IOO PDC T—
+
+1 Case and O(MelCaAse au OTe conside <Q d rere n 2 0
+
+od words indude "if". " hile" of ef
+
+4 Len Identifiers can he of a
+—— ngful_a ond iesipliae
+re
+
+
+- Putnon I impo weit foyaly@ re lo ae Pagan enale
+
+| Cc *. «
+i a
+pTO ve DcTHaHi nag © QO Hae=
+
+3:2 Data Types in Python
+
+i} . |) I re |
+i Data ipa t) moan ferey t tne, Girteren
+
+| KINc O Qige sale. Can pe. GAOosiagheaq ro a able, :
+Ne GE min Ne NATU e ake GOTO ANA De
+
+i operation e @o\enigels PelY“rormed on Mem -
+
+1B |, '
+
+| num dictiona Boolean, se equence, TUp
+
+1 OQnq Nn meri NC DTEAC Ompiex Num he roo
+
+|
+
+CD
+G
+
+|
+}
+|
+@
+J
+
+4
+OO
+
+lin obele mieder
+
+eiveraate Mpe @vere OY 1) CPx NUDE
+| rea an © MAQiNar Aelaw
+} , =
+Q.: mies nt) NTT Ge, re DT eEsepn
+—
+
+NU Tanctlondl part - to
+
+aACTIONS rO PAOD Ie) to
+
+C- (omplex Numbe OMP ILA OM lex
+
+Q fed ONO IMaqgiwcdyy Dd
+
+O ; 4
+} 2
+
+Thon <SUPpOITS Citreren NUME
+
+COL ACTO DEA
+
+| Diedione rigs_ate_key i by.
+
+| Cl praces_-Each_val he ane ele ue
+Key allowing for_eFbicient lookup and _retieva se
+
+| example, i ea LOOTLE MADR ‘elf
+
+|; oe lee
+
+| New!
+
+oleleline ‘
+
+ee
+
+| Raalean | boal) * Rooleans qe ( rts buth values. ma
+IK ne o or raise: lhe cure clsjia-opralions
+| @inke conditions : POY example ON) A_ = A
+
+© ORBS
+
+Drdaces ohic Seu) “TO ¥
+
+MaMNemMa7ica J NTE seCr Oo
+
+j
+pepmeies For example fruits = + apple! 'hanane
+5!
+
+aquer)ce oprece 0 - a
+A 4 C 5 U “ S : ] bh
+Sia ie Oo. STOre Osclere ae ecHon en ite QOL
+i nas (str : Snind EPTESOr) ae ences af character
+= ee OOUDIe GuOTaS. FO Kample:
+
+we OO
+| b- List C Ii alli are. ordered sequence.’ ot
+men Ncdosed in qauwan Mach ers ach men
+
+
+¬
+
+De oF Gnu dcdtia tupe.- fy example numbere = 17,2,314
+| ApleS (tuple) : P are. simildy tO Jishs bur are
+| chanaec Once deHned: [De are enclosed nm PqTO~
+| INAS.
+
+ale DIOS Ip on
+
+‘
+© = (i ra
+PUTDoY) CM D QO WOYO O iat
+
+OO€ Cl }
+
+a
+qyjQbie hame OY Identifiers:
+agua &S ole OQ Kes slik in detinina De Oli wiie
+Dia arammers -
+T saath ONG YT OaIDs a) on CiOSsé& ale dle
+List oF all “the K oras JN puthon *
+3S
+
+cle ind eTuYN
+dna contin To ambdqa
+8 det om ONJOCa WNil€
+€ eC ole Gi ODa @
+6 Sl eo eil
+a
+‘44 Operators in ruthon :
+
+
+¬
+
+| g ~ ———————nas
+
+oUce mai (|p “Here. Cre! Some Impoltan One dayie 0
+
+fv ' re
+ACIMMes (}p OTOLS
+
+| Acstliereneitten. ‘ Yato
+
+z OMG ON @) PLATO
+
+&@
+P)
+are!
+| Toy) Tne
+| ateia fix
+‘ . .
+| econd oPperana Ne 1 Su f. ne Neda - FOY exqmbdlie.:
+
+
+hgn_rdht operand -
+& ‘check it the’ le (berdnd }S lass q
+fant operand -
+
+nan or equa =} ' Checks | nee
+
+*Assignmen 
+Operataxs 
+Assiqnment 
+Operators are use 
+ton 
+yaniables They include 
+* ogical opgakors 
+classMAte 
+Equal to [E): Assign the value on he tigbt to the 
+yaiable an the˜
+Date 
+Campaunda ssiq1ment opeators(=,-s t) 
+perfom
+he pecihied artbnmetic dh erations and assign he rEsult 
+to vahiable 
+Page 
+assign vlues ta 
+loaical operaars in puthan are used ta perfaxm loqica 
+Operaiasa S- on 
+Boalean values 
+* Bitwise 
+logica) AND(ane): Retams tue if both apetands are tue, 
+otheruuise false. 
+Qperasotg 
+Logical OR (o):Rekurns tue iE both ate one of them is true,
+otheruise false 
+Logical Nor (nat): Returns he opposike boalean value af 
+the opeand 
+binars humbeLs 
+Brhuise aperatats perfaum operaians on indivslual bits af 
+Bi+uise AND):ferfoums a bituwise AND Qpetations on the 
+binany tepnsenhaians of Hhe aperands 
+Copyrighted by CodelithCuvious ·Com 
+
+- Bikuise. OR): Ferfonms a bituise OR aperation on the 
+binaus rep ESentations of the bperands 
+*Mebership Opctatars 
+Bituise XOR(A: Perfoms a biBwise exclusire OR operation 
+on the binars representaion o he operanas 
+Bituise. complement (: 
+lhverts the bits of the opetandr 
+LeFt shifl (k) shis the bit ot- the left aperahd ta the 
+e by the numhen ok positions specitied by the 
+right operahd 
+¬ 
+Right shie(>) shift the bit of the left operang to the
+vight hy the numba ag positions dpecihied by th 
+Date 
+Page 
+Membesshbip aperaors ane used to dest whether a alue is 
+a member d a sequence 
+entity Opetators 
+n:Retuns thue i both gpetands reer to he same 
+abËec (sequence) 
+Not In 
+Returns true 
+boh opetands do not reters to 
+he same obiec Csequence) 
+dentits Opetrators ahe uced tn campare ´ identity o twa 
+ohjecks. 
+chjed 
+Is 
+Retuns Trie if bath operands refer to the same 
+obiec 
+do 
+the same abject 
+ls 
+i 
+s not 
+Returns True 
+both apelcnds da not refass to 
+Copyrigbte by Codewith urious -Com 
+
+Lt List 
+4List,Dietlonar set 
+ahdl 
+with 
+commas. 
+¬ 
+Date 
+Page 
+Igpe onversion 
+In Puthan a list isa veksatile data stucure 
+Hhat allous you fo 
+ore and organixe. mulliple items in a 
+Lsingle variable. Lishs ake deined bs endasind a sequence 
+of 
+by 
+a 
+Lists in pthop are otdered callecions o elemenks ubere 
+each elemet is jdentied by its pasition or index. 
+lists are mtablewhich mens_ou can modiy add or 
+kemoye 
+elemenks attar the list s cteated 
+ist decaraion 
+Tn putho. you. can cleclare a listby endiosing a sequence 
+Lo 
+elements wthin square brackets () Here ate a feu 
+exampl.es 
+hurabers =LR,3,4,5 
+FnuitsT'apple"," banana", "otanqe", "qape" 
+Ti this example, 
+we have two Jists. The numbers 
+list conhains intcqer s, 'specificaly the numbers 1,.3,44 
+Copy righledbq Codewilh Cuvtous -Com 
+eements uithin scudie brackets I 
+and 
+and Geprating' Hhem 
+
+c./,i.ssMAtc. 
+Date _
+_ 
+Page 
+' 
+,,,- ---tt------- ----- ^ --------
+CopJ r~'nte ~ CodewiihCLrr10LIS 
+I Con1 
+
+/--- tt------------`---,----=^-
+̃ ri3ht~~ b_g CodeWi-lhC~rious$ Com 
+
+' 
+II 
+h 
+
+• 
+̃ ri3hte¤WithCun'oL(J · Com 
+
+• 
+eJ 
+ml: inside ano:l:ber jt _.s-lukmeo:l:, c.1:Ea,-b5 l}}Ul1+·1rle levels 
+\, or cooctAions ood d ec1sionlS . 
+
+e, 
+F Bloc.k 
+SK)p 
+be exe 
+ihon i-s true, 
+̃ riq nleJ¤WithCurious j×
+
+-fg 
+" 
+q 
+I 
+qnatber b\ ads 1 
+~ ress1·on if Block 
+EX te'5si'on / else Block 
+
+peta se
+
+Woreyy) eth
+
+t
+K inaemera sen : Sragtuyye€
+
+|:
+
+f ;
+. | j
+y j | }
+= ae |)
+is f qf
+i} ,
+; i
+SS SS ———-| =
+.
+
+' .
+
+eee ES
+
+,
+
+c./i1.sSMAte. 
+~ 
+,_,, 
+Q 
+Oate 
+c 
+I• 
+Page 
+_ 
+at 
+-
+I 
+Floul~htt ,i 
+I
+-
+-
+I ffiar.\- ) 
+-
+... 
+-
+/~ Hl\.~¿
+\ ccndiho~ 
+I\ 
+\ / 
+/ -~~ Fa.lse. 
+\ ~3/ 
+/"\ 
+I 
+\8/ 
+/ ~ ~'\. 
+\ --g 1/ 
+\3/ 
+lfoe.. 
+Tr11 P 
+71'UP 
+Fa.lse, 
+,,. 
+,,. 
+,i,, 
+, / 
+E-xprnssion/ 
+E:xptess ion/ 
+Exp~ess iol') / 
+Exf>iession/ 
+i~ b\ock 
+Else-iF bloc.k 
+Else- W block 
+El-s~ block 
+~L 
+.L 
+I 
+J BtoP ~, 
+S~ntax: 
+I' 
+-
+. 
+if rnndi-hon1: 
+#- code -to be exewk.J i candi-lJonl is 1m~ 
+e\if conditioni: 
+✓-
+=It coed e -1:o be ~~J ,1 co nd it, ao t ,:s l-aise , condi'ttan2 is !rue • 
+,, 
+.,, 
+e\i 
+rnndi+1·on3 : 
+=#=coc/e to exe.aded J condrJt , condYJ .Q. ,:S -ta}se,,, ({)nd,lJorJ3 is /rue · 
+_,, 
+/ 
+else: 
+=# coJe to be exewle. i al{ conc:Jitlor;s ctre. 1o)se · 
+-
+
+Seo e, = 7.5 
+rint '' Excellent '' 
+e\ 1 aroYe ;,,,=80 ; 
+t\nt C' Ve~ 
+I '' 
+e 
+I" 
+_,,,,,.---ti---------------- ------
+
+n1 : 
+e execuJ 
+· mndi-hon1 1:S ,hu¿
+e 
+eat 
+,·tionl co i·hon~ iis +rue, 
+ion f 1:S fct~¿
+8'Qm e.: 
+income= 50000 
+- 18 : 
+/ 
+for ct loa.n.'' 
+e 
+·. 
+for q [oqn '' 
+else : 
+tint " o 
+re. no+ 
+:=--.!Lil 6...e.~s;U~LQ..tnLe_:r±:u~~;~~!LL:ruO...:__cb_e_ck_.s _i\_ 4h_e_ r n_co_m_e _ \,<_s_8_ff_ ' _ _ 
+ct __
+~ --U----------^-:-^---
+̃t~h-led ~ CodeWi lhCLtr1ous • Com 
+
+--
+-- -
+___ l=--_-g-::;:_-l:oop-s __ _ 
+- --
+----
+--
+I 
+--Ii-------------------
+- -
+. . -
+1! 
+. 
+r~+ho1Lf JOYides__sev_er_C1l½pe.s_oLLoo ps--l:o - cq./ er -
+---·-----+lo. d1 FFere~b_ loop.i_nj-nee:ds_:_Jfiese_/oors_of fer_dj FFererrt ajDk
+---1 _ond __ c:ond1-hon_=_d1e.ckin3_ofip1o_ac.b_es_:_wbil e_oe.rvi ~_j-JJ́_sq me_ 
+--· 
+I p-urp.ase_ot-_ exe.cu-l-1nj_'9ta±elTienb__1_ereakcfuJ---- -
+' 
+______ )Jne_avaiJqbJe.J.oof-5-i.n_pj+boo_art:...::~--------
+~----, 1 · While_ loop : 1±: repmenls~oL3toup_Q-t_ ~-k-~ent 
+______ .a_s_looj_as_a_spe.c1{1..eLCOJ1dJ±i.o_o_t6....±rue_· TheJoof _bo~ - -
+----
+,'. __.i'Le.K.e.cu-kd_o_D~- i Llb~con_di±LQ~is ___ eval u ct+¯_ ct6_ +i u e · 
+-
+_ 
+___._fL_ for_loor^IEJ~ 
+loQp_j_~_ us.eclb__ilerale._oveLa_sequence. -oF _ 
+_ ____ 
+I e I em edts_,_s_u_cb_a_s_a.__Ud__o r ah LI?9-~LLsim fl if( e.s_-+ b ~ mq n-
+- ~
+~9erne.nt ?t -tb~.Jo.o1~au_ctbLe_ ao_°-e_xe.cU~_a_ code_ block _
+___i_:Fat__ectch_Jk1n_1n_±b¨~~u_e.n_c -
+__ 
+_ 
+-
+~-- N e~ted loo f __;__i~lh.o.rL o.l to_ul\5_ ll(Lj:O_b qve...J o°f ,s___j VJsid ¿of her_
+_ _
+_ loor_:_lois_ Cb,O_cer. of nedin.9 _ _\~F- eDqbl~ 1..ts +o J-ler~ 
+___ j"hlOU_gh __ muJ+ipje,_\ete.ls~_:itcrctl:ion___, e1teo1+1~ _a_ _ loor w,+hi ri 
+____ qn o-fhe.r.. la.of · 
+___ _ 
+•·-
+-
+•* . -
+-
+• 
+-
+-
+--- -
+-
+• 
+---
+-
+---
+----
+- --~ .. Pctss_Bbtetne.nt_:_______ 
+___ 
+_ 
+--·-=----___ _In -~+hon Jhe__FQ&, _\Shl-lement i.s q r'Qce.holder -
+--•· Si0t:h1en+ _+hut does no+hi~~- It _i-s U\S¯when˜~ernent 
+.. ,s s~n+a.ctical~ _ reg_uire.d_ bttt jOLl don·-h WQn~ -l:o 1e.rfonn 
+-
+__ . o~ adion or _ w11te, <lY]l\-- code u+ -+h J f°'rr\: · t o.d-s 
+. _ 0.6 ct 
+nt,ll\ Ofera..\.io n ctn cf hel r.s in mqirJtO:ininj --l÷
+_ _ .. 1Stfuch1re at r~:1ram• 
+Cop4r19hted ~ C'od~WithCqriotts , Com 
+
+- -
+---
+,,,. \ ... 
+___ --tt"i --
+The_ ~5s__sJ.~kmerJ-~_IEL~c~~mon~ used as 
+a. 
+~pJoceh old er__ -f'oL code.___ -!hd-_ w!l Ue _i mpl em enied laf er or a-s 
+--'t;
+1----pl~celxiLdeLfoutnf½J -fund10n&_oulassas . I+ all~ws 1ou 
+---~Cl-. Wl tte_valiclrode._-1;Mhoilue.e~mm ed iJe I mr \em 1chl:-
+--il QtlCD · 
+-
+I' 
+etnon~qle_-lhe._Use_o~_tbe_P~ -~ktcmerJ_: __ 
+L---+---
+. 
+C\_6_ 
+-
+\qceholder -fur _f~re_cod L Ln1rlelY1en-k-t1 OY) 
+-
+,j 
+I 
+. 
+n (): 
+.----.,.tt----+-=--
+q ---1-
+qce.bold er :fof coro k_ruJ_c_9J ~--- _ -
+-
+________ c~ qss M c 'L-""-'
+-ss=-: -------,-.....---------
+~---tlt----i----=-'-"''-=-/-J--f-'~=-i=...=~::....,_f ~
+a. ss ; m pl e.-men .fa1·an. ___ _ 
+-
+-~-~LJJ/ii_luQQf :---: -----------------...;
+--___.._ ____ 
+_J~,_
+.__._.\e----""wbile loop in P3:thon re1_en:t_ed~ exe.c.u±e.s___
+Cop4ri:1h-t~d ~ GJ~withCurious ·×
+
+._ 
+.. 
+·`-- -
+----·--
+..˜bloc.le cf_ cede a.s Jo~_as_q_spe~ifiel ccndJion. rerr:ai:j';-, 
+- ·hue.· ll ~05}s _ -¼he._ cond,fian_ beforel_each _,hra-hcn._and_ C:,uiJr..l:!3 
+-lo e.\-ec.tte -the cede. block un+ill __ -lhe._ccndihcn_eval~a..+e..s _. +~ -
+fct\S€.· 
+_______ ________¡ 
+. Exomfle. ~-
+________ __ 
+-----
+_ CcunL. = o ______________ +-_
+_ _ 
+__
+_ whiĺcollnLsl,._~ = --------~l...---- -
+- flir.-l (coun.f:-J _________ /-- --
+c.ocinl-_ t= 1 
+_____ _ 
+___ Here~¾.e~ndi&;n:__ide_~te.ss10n _ _oLconditi0,;_-fhctLis ¦ .
+'---- __ e,alua~Ed_before._eo.cb_i~ler_q_bJlJL...JF ibe_coo:li-h·~o_fs _-:-rJE. J 
+__
+________ ::fhe.._code _bJou"-_i-o _execukd-
+- - 1-
+- -- -
+--
+_
+IL+h ~--coodi-\: \Cn_js._:fufse.--,:lhe_lo o p- 1:.s_el(Ctt~_cm_d _-H: e.._ 
+pt °JrartL cont·nu e_s_u)ifhJ-he_n exLtsla!ement_ aR-~-fb e.. In~, -_
+--- ---
+---
+~nMx: __¡ 
+l
+G · -2. 
+~) l .:-)'"' ; 
+I 
+lfie for loop in pr,on is ~sd -6 ikr~e... 
+oret˜ffijuen£.e o-F eletnehhs , .Sllch as a !is!-, ·h1f1e. ,d-i:YJ, 
+or rar:5e -
+I-!: alloUJS 'fU. -!:o pel~rm˜Get or actions ~r ~ch itErn )I') 
+itle. ~e_t.l ence.. . TRe. locr \'OTi<l.b le, -l-~\es -´ value. 01 e::tci) 
+ihrn in -H1e &9L\el1ce · one. bj one , until\ -lne ..se.1uEnce is 
+c~p ti.:J--~2l 2d [,:.\~\',~:~::,~·:"'~ •:.:n' 
+
+_ -tt-ex.baus.hl_. _ 
+------
+--`--
+-
+- H----:------ ----------- ·`
+-
+-
+----
+1· 
+.--tl-+---LfoLi.tem_ln_ ~equencc:::.,__ __________ , 
+___ --+l - --'-' code.. blo_ck J 
+-
+~ -----------
+I 
+Hlli.Jb_e._j tem rept e£etl:bs__J1b LJ O Of _lldri ab ILihctl--
+- -++-;' ....,_ 
+<1-+-\.e,s_-lbe 1Lalue of encb i+em in -\he se~ld.fb~e-llie__mcte b!od. 
+i----t+---'--'-1-filde_±h_e_.lQo.p 1s ex&.uk:L.fo LeQ L~ rn I n 46́s e 9 u en ć·
+• 
+'X 
+\e1 : H-era +e ov~
+l.__ _________ 
+---: 
+~ -
+...,..' 1-fl_,___,_t~ppl e. '', '
+1 banana.'' , 
+11 chen;g_''=1--------r-------,
+--
+. 
+. 
+nw,·..L..,, -L....'.....
+: -----------, 
+·n±-(-fruit,J-------------r---
+lL ! 
+,, 
+Ii 
+-
+- -- -------
+ii 
+Coplpiqh{ed b~ coaewd.-hC~rio~s I (orn 
+
+.9g 1_ 
+--~ £xc:1m le. Z ·. lletale _ u.si ~ a ra~e ___¡ --- ^----
+- _: __ for_~ in _tu1J9e(1.5) =--~=-----_--_-_--____ ---=--~-=-
+-___ : ___ ____ nnt ( ,) _ 
+----`~ -- ---`-----
+- ---·--:~-0 
+ut._: ------------------
+--- ' ̀ _____________________ -----
+-t 
+- · ·· --·· - ·-------------^--·
+3 
+- ----- -4--------------'-
+------- ·:--- --------------'----.-
+. --- - _.; -----in-=tbe._aho_ve_~ctmfk~_be_.rg,Q_ge.,_(13)_-Euncli'on_ 
+. - --·! _9en~rates_a _15e9uenc.e,_J ____nuro\:ie.t;s__from_i_-f:o _-1, ( exc\ucive) __ _
+. ---~e-loD?- Yar.1oble i ~hes~t\1e.__rn\ue. 4-~cb- numb_eLi n_::the 
+_____ ^s~uenle4 _and _ 
+_4b~-rrmlCi)_~krnen1-_1nrrk_ ea.ch_n_vmbex_. _ 
+
+S9 
+.--, behiieeruoc\i-~;-lue in _+h ; -_ ~~juttic¿_ - _ 
+_::=l,1:mro Fle Lllera.k-Ovei _ q _ Yd~ e { humb~ 
+--r 
+------rtF=;;:======:::;::== ========== --
+____,l_foLLJLIQQg e_( s_)/ __ 
+: _____ 
+_ 
+---
+__, _
+Prinl.('-"""ri) ________ 
+_ 
+1
+1 
+r 
+,, 
+-----,J-__:_===~=======================---------
+-~j_Dufyltt:--: ¡ 
+0 
+I 
+2... 
+' .3 
+i--------+-; Emm~LU leta..k_ltli-l-h_CLCYJom_rctt:i2e.-_ c\JlLcii-cr-----
+e----
+'l i=====::=:::;===::;;:::::============r--
+r.---~
+' 
+_ lti_j_o_ ra nje_U_J. l O 1 ~ : 
+r.--------....i-,--p_rio± (i) _____ _ 
+r-
+-.Lout T,( ~. ----------------.--.!
+'1 
+---· 
+('op1.(dqhte. 
+LtYIOLlo •×
+
+n_4hi-s_ exornp\.e,Jh;_r~~~ ( 1, 1o ,aj "tuncfion _gener?-fe.,s ~ 
+. _ae.queo.ce.,_ot-;_niJm~ers _-&om 1 -1:o. __9 wi+h ~ e-kp -s1~ or 
+--L -t:.Jli Uoo p_ vq nab lei _tq Ke:s~ --the val u.e, of &ch. number h' n 
+~--±be._s~~ue.nce._,_c:tn~--±be.,_ pnnt--C0 ~knent:s ~t1nta 
+eQo 
+_
+_ t)l-ltDbel ·l 
+I 
+-
+- ---------
+_aL1'i:!l:ii e---Du eLln_,sei:JUebce-ou.: r : ----
+:#=ouJer la_o_p_();)de-6\Qck~. __ _ 
+.---
+-i----~o~~r ~Vctda..bie_1nne.L.1~0- se.r1e.nce.- inne.r : 
+____ _ :=Jt.Inn.eL/.oop_code_block _ ___
+_ _ 
+-- ___ ,.,____ _______¡ 
+. --
+-··-------------;-
+-_. _____ Here, Variable__oLl-k represents -I-he loo f vorio.b le 
+-3uvJhe.. ou.-ler _ loop , .an_cLsequence._ou/er iG -ihe ..se1uehce over 
+_ which _ +÷otA.teJ- lo°F 1!:e.r~ 
+. Exam f le '. 
+_ -
+_ _ ·-· for i in raQ_g~ ( 1, 6 ·. 
+. _ 
+fo1 j in rq~e Cii6) : 
+pb"\nt (i * J) end& " '~ 
+1rint0 
+Cop4r,9hteJ bj Cod~Wi'lhCun'ous,C'orn 
+
+~-------
+.----;;F==:===================r 
+----~·,. 1 ~ ~
+- 5 _______¡ 
+1 
+6 g /o 
+--~r--3 _6_9_:_\1-=
+15 _____¡ 
+, '1 9 ÎI 6 .zo 
+II 
+I 
+" 
+[opu r icihted b4 CodeWithCtnious -Corn 
+
+---- -
+--- ---
+-^------------------------
+~
+:i 7· Ll,g:lhutL~S~i~L~D.8b-- ----------·---
+! 
+`-
+-
+... 
+. -
+- -
+------ -· 
+(op~ r iqbled ~ CotjeN ithC~r10Lls •×
+
+II 
+; &trl ~ I l\ello I 
+0//= siri.9/0 7110/e,3 
+; eh ..'l_ = I Wo r)<l ' 
+-:-//· JJocihl Q. 711() L PS 
+:I \Sir.a .. i1 "" n_1\·l11 on 
+I" I 
+,, ,, " ' 
+I 
+l 
+,-. r 
+I~ 1
+owe.r LL l~n.:JU.q:1¿
+~tf ·1ftf e 7r.k'J e.s 
+! 
+,1 f rint ( ti r I) 
+;I 
+ein t ( IS/ r -') 
+i\ 
+r1nt ( & ~~ 
+:---- -------- -------' 
+!i duJ-hu.~ : 
+:j --.!f' -
+,, Hello 
+; 
+)1'\ot \tj 
+11 
+f.~ I noY) is r,ower / uJ \an.3W!8 e.. 
+!! 
+In ·lh_e._a_bo-ve- ex_e1_mr-1e.-, _w_e_c._rea_l_e, _·lh-re:,__e_d_i_rl--1er__.e.nt 
+\Shin_9.s ualn.3 .sin3\e 9u.o !:ea, double: 9uole;, ond ~[le. 9u.c~e,s 
+. , A\\ -lfae.e. wo,p d. re valid fo1 ere.ct.~ filii0_315 in fl tho n • 
+T 7·3 _§h·,o~~ -,r}_cl~xJn1. and_ spljlL1hcJ : 
+,, 
+In r~lhon' ehin.515 are. Indexed \Sior H·n9 frol1l o, 
+1just \ihe \n ma~'\ ol11eY pro_srqmrni~ \dn.3UCA.q_~· fay lnsict.Y7c¿
+-\ne. '3hit5 'HE.U.D' can b~ l~d ex~d 
+QIS ~hown below .. 
+I 
+i! 
+IS \.r = 
+11 \I E L 1.0 ,, 
+I 
+I' 
+I 
+I 
+Copq1 iqhlc,c\ hq CodeWilhCu11btts• Com 
+
+---
+------
+----
+-==-~exa air le_,__eacb_lelkuif_±be_clr_j 129 _
+11 ~Ell{) ". il'l Q6S~~~ [ 
+_ __ _ao_ki_J n_d~cl.in3_iron1-o~ __ ]E.e.J.e.H·_e,L1-LJs_QL1 nd ex_o '. __ E - J.S 
+__
+__ oLi.odex j, ''I'' 1s_a.Uod_ex 2 o..n.cleo __ on_· Understand 1!l.9--
+-- Stl.L~_incLe.tin9--1:S_imP-oi±qn_~_be.o.e0tus_e.,_it_Qlb lJ-}$ _yo LL -lo_o.cc:ess -
+___ _q ncL.ro.o ni filla:le....llf kif 1Jc._Ch a ta.ck.s_̀;,,i-l-h in d. ,s-l-r i' ~ 
+· 
+-
+-
+-
+-- -
+7·Lj ]ele.tiB:9 -\be \Sh:iQB 
+_____ -
+---
+-. 
+1- ---------1.o_pJJ±hnn~a.n_d_e\e,-\-¿q_d,,i'l3 -~ - assi-
+_
+_ · =3nin-5 i ±: -the ~olu..LJion~ LUsi:Qg--=th¨d el_k ~word~-- ti er¿_ 
+__ 
+Q(e %Uo me±ho_ds to dele-tf;_a_cln115_· ----
+-`
+--
+- ---- ~-sko_g = '' ~elLo_,Jdo.r~-'-' ______ _ 
+____ _ --~- _to~ __ Ju·123 -=-No.ne'-----------
+- -
+___________________ \n.Jbi-s _method ,J÷_variable.. m_g_~1'n3-
+__
+_ ___ .. J-s_u-s.s~n~d _ to_v.a!Ll~_None, ett~chy~ _deJf.~·n~ 
+~tdn_g · 
+-=__. ~~-U6~ the •a·~-k~~6~J. -
+Cop4ri'qhleo\¤wd:hCuriou.s ·×
+
+-˚
+- -·--- -·`
+ii 
+r = ' Hello' 
+~ -------------t--
+i:.---_____.__,t----~ 
+= ,, WOL.L.=d_''-------------t--
+eouH- = sh + cir̂
+--~Uepe±i:b OD C *): lfi e_1E re-h tiQ.ru,f mtln r is u..-s¯to ~ 
+,_____, __ ~m-m~\e +irn __ . ¡ 
+c----,LfxqmpLe..~: _______________ 
+____,; 
+1 == '
+1 He!LQ_" -------------+---
+r--~1---~~u.} t-
+G'tfj_~3--.-----------1---
+----1----P_rhJ±:_ltes_tJ-ll)_ -i.E ~ct;; 
+t -1 e Io 
+ell o 
+Lo f~Yi._g hte()\ by Codd-4ilhCurious , Com 
+
+:=-~J~d ~i~( [J) ; Jli ~~ i~d ~i~ or era.f-o r ullows you. to Q cce:)35
+--
+-
+indua du.QLc.harocl£t~ _ ct C\ :shi-'2'3 ~ +heir f°~Ji i an ( Mdvr · 
+`
+,----;:bqmF le_~ 
+_
+_ _¦ _ 
+-= F _=s==;:_=:J:_-==:_"~H::::;:
+_~\\=0;=
+11 = ===========l 
+~--...r\n\:Jclci[o__]) =ft o~~ 
+! H=-
+_ _.,.~iitl-.lMm) * 0111¥~~ _ 
+_1.__ __ 
+--
+---...----:^--=--`---------;-· 
+_ 
+~ S~dn;l ( [ :J) ! ]li_~li__ci~_opera{oLis_u-se.cL to ex~c~˝
+__
+_ subdrinj--1i:om_Q_1sh-in..3_bj --spe.ct bi in_g 
+Q ra ~ 
+e. or ind I ce.s ' 
+Fxqrnl)\ '. 
+-
+-~CLL..L--'~~,_wom~''---^---
+--
+--t--~r.in:t_(std [6 ~ 11]) =#-ou±f Ltt : W~rltjl-----
+. 
+-----
+__ E-xqmple·-¡ 
+6 1 = '' Hello __ Worl ' __ 
+rim- ( '1v-Jorld ~---in_~td) 
+-ffeoc.Jpuf: Tn.t~ 
+rint ('' p~thon '' not in sh!)-=#= output-
+~ Tru ~ 
+rint (" print~
+1 '"' d-ci) 
+# outJut-
+~ pq/ae. 
+rint (" He\10
+11 in $0 
+-=#= oiuJ-: Tn.te _ 
+Lop4r~~lJ ~ Coc\eW,thCurious · Com 
+
+7 
+-1-:- --8-· Fun ciions 
+I 
+:· ·, -- -
+-
+... 
+. .. 1;--~.'. t __ JundtQQ. lD 41\hon :_ _ -~ __ _ .. 
+. . -- It -·-------·-----
+. 
+. . 
+-
+-
+- . 
+-
+- ':----`---- _______ Fqnd-ion() in Pjihon are bloc.ks ot reu6e1-b_l~ 
+_ -· .. + 
+code__+fttt r~-to1rn . Q -6fe.ci ti"c _ -\a,sk, lf,~ bel f. in 0~ cin,xl~ 
+_ 
+1
+1 ancLclr.u.&t1.r~g- pr.o3to.rns_~_bce.ak1Qg _-+hem_c\own_, nt-c 1.Sm-
+.. ---;\--u\\e_L,_rnore. __ man~ab\e._ Lark. 
+_ 
+d 
+___ 
+i: 
+A_funckon i-s_d£tined __ u~in..5 _-}\-)e_ def-_ k~wor .1 
+_
+--....: ! ..........,~olloweclb11__:lhEc._Jt1nclio ILl'lQ_mcand rrc:m-lh e.-s i.s . A fllJ . r e4ui re.J 
+-
+----tt---'
+I I ar~grnml'k.~ qte_ -6?-➔e.J_w Lt\:lm_-1:b¨ pct rq rrt\i 63 :-s j 
+r --
+: 
+lE¨b_o_clj_ oJ_-lh e_--fu n_d1 ·o n J a._i n~ e tl tf.O.. dJlct -
+-~'· _eoo±ains_±b_e_c.o_de._·H1a.Lwil.Lb_e_exe.ctLW_wbetl.=the_:fuod-ion 
+I 
+-
+~
+· __ 
+lS....____,_CQlle.i . 
+. ------· 
+; 
+RmJions_~um_valu.es_Usi ~ --th¨r~tuto__ _
+--~
+'. , ........ Sta~if~tnenL_wbich_olLQLDS___Tue_Jimeho b ±o_pQs.s_bct_ds_Q__te_lSu. L-l 
+~
+~-a t-1nfutroa±io n -buhe_cct lle.t_· )_f_Q_ }ncb~o b_ do es no-±-_ have. _ 
+_ 
+___,__,_, a _re_-½ m_B"hakm ettl,_LLw iJ L~rJL_N.Q.ne_ ~ c\~ f u.\-b · 
+___ _
+• lfi~es JtLfunc:tLor:U_ 
+---·~ Built-=: i n_f<lnchci-n~ :_ 
+lne,se _Cl~--r~= 
+~ ef h~J -fun ~ti on~ thQ-1-_q ;,~pro -ad~J 
+_ 
+, b3 ~on_ Jli~__ate_t1'.a.dl~ _ovaibble. ~out&uoithu~~l,!_~
+---,-.-, Q~-'l.cldi±lO.na.L.nJ d 
+~~ B 
+Lt1.l±.-=_1˝-fun c:-B o ns_ca v er_a¦w1de_~_rctt~j Lal
+--
+i £ m&ioooli:k03_c_Such_a,s__rrLo LQ,_ I en iLra 119 e.JL1-10 ,Ll+ LLQnd_:§ r¨J ~ 
+_____ 
+__Jf)e-s.e.._func._-tion-s __ are __ accessib\e-_~hro43hou±-_ -the_ ~tboo_ f~-ITLrn 
+• U-se.c.& kg_J_functi on~ : ]oe15e_funofu n~ _a_re __ cte.aleL~e.,_
+C'oe:J t1~11te.J b_'j Cod~w i-lhilincll3 . Cbm 
+
+' 
+I 
+48 . 
+I 
+.J, --
+- -- ----
+----:: ~e -pro~ramrnedo rrfuy~ -sf ~it,c -¼sk~ -ba~ ;n-4h,e rr03ram 
+--- :;_:,S_ .r~uiremen-\s · User-. det1'n¯funcli'ons heir _In .break,~ douJn 
+-- ;;˝f1°3rr.Hn ~ inlo ,smaller, rriadul Qr corrr o ~erk , ~ak i ~ -fhe_ coJe 
+_____ .L tnore. or__gan1t(J _and _reusab\e._:_ User ~deft'ned _ 
+-f.und-100-s Qre called bj 
+--- +- ~e_iu ~mas, and _Q!:lumenl-s CQn -be.,__ ra.ss¯_inl-o _-\he,_-funcl-100 . 
+--·;-'T- re9u1red-_ __ ________ -·-•-·-•----- ___¦ ___ _ 
+:.-----·· 
+--------------`-- ---- ---·-· 
+-
+:.....----' ~· U-s uhe._d eLb~ W_OJ_d-=llil\o wed_bj_+h_e,_f unc~· on _l) am~ to .define, . 
+;.....-----,--, ::thuun_chan · For ex.qm1le.-)_d_ef 8recl()_' • ˚- -- ---
+-- --
+:..---~ ~.:.l\dd_ra1enlheeJ?s._affr_±b e_ftm_ckoo_n.ame __ lo ...def't'ne. __ a ~ -
+'-----1rq 
+tam.e.:\-er,S_jb_e_f_unct10.o_m_q~_ a_ccef-L: . .F-0 LE?XO ro ple.,.,. def j re~ [ na~:
+~--SJJse,_o__co Loo__0)_lo_Jnd i'oxk--fbe_~--l_oL-+he_:func-tfon_~ _ code 
+'----_ 
+____...6\o ___ ,._, ______¡ 
+=-----½_._· \ndeot_lbLcode-6lo_cL+.b_d-_ be_lo_n11a_icLihe,_ fu nctfon __ u~i !::] 
+___ sr..ce.s_oU:ab~ • 
+____ _ 
+'----~_l,,hi~e_1be._coda_lho.Lyo.u_waot_-\:h_e__ fonci-i o_n_ to eKe.cuk. 
+---G~Orbona\~ .,.use.Jh~rekto_s\-o.km_ent-__ ±o ~rec\~ -\he_ 
+Vd.\tte, -lho.t-
+_ -\he _-funcli·on_ shou.\d_re±uro · 
+_ _ 
+__ _ 
+_ _ 
+_____ . 7: Gill -!he t=+ion_~ _1.1.si03_'.tts_nam¿1°lloweJ. ~ faranihese.s 
+____ _ 
+__ Exnmp\e .' 
+deF 9ree.t [name)~ 
+prillt ('' ~e\\o, '' + name+ '' j 'j 
+· _sied ( "jo\in j -=/F ouJ-rul- : He.I lo , joh~ 
+
+711 ---^--------------
+.
+1 
+(' 
+• 
+t ' 
+• 
+I 
+I 
+~ 
+;I -
+. 
+·I 
+y-
+ii 
+--`-
+-----
+-
+--
+~ 
+:=· .]/-__ g-
+_. ~-- -.F-un-c+-,o-h_-o-al_lt' _o_g _ ___ -__ -.. 
+I 
+~--1 _f uncl-i'Qri_cc,.l\ ln.9 j n- ~~n Is -lhe rocess ct executi '!'.I a def; n ed 
+-~ _f~n_ctlQ_fi_bj_llSLQ9Jts __ oome -follow¯bj pa rq n+he1S~ · When d . 
+~ 
+functfon.Js_r.alled, -´ code. in5ide -l÷-fundim s code block 1.s 
+1 _ex-ec.ukd-
+-~. 
+·---------- --
+1 
+__ -
+:!_To_o_-.a-aU- a---:fi-r.lOJ-cH-. 
+.o-
+□ >- fo- _-
+11.o_LU_-)he,se, ~f6 : 
+I 
+~ -i1:_ 1,,hik_the_fundion_cu1Lbj_Usin_g -the -Func-h~~ name -follow¯
+=----' ~fQtan.-tbese.sJoL examfle ,_greet_()_. _¦ 
+_ 
+:.--...._;-?~· ltle._fun.cb:oo__acce~- a~ _ orgume.nb or 1arame-ter.s , fct&S 
+,.____,! -=1:b_e_m_instd.d~mth ffiBS_ · tor_ exam p 
+\e , _:l recl: (''John) 
+, fxgmpl : 
+:..___--l----'"........._8L€d:J.n_Qffie.~>-: ________ -
+-- ·-- -
+_____ not( "Hello, l1 tname._+~ ''~!-'' --- ·----- _ 
+_ 
+_Brre±-Oo.b~) 
+=#=:ou±pd-: '' Hello_, Ioh n 1." 
+:-----------n_..:thi:s_exomple,Jhe -func.-hcn 3reet IS defi•ned 
+,___JJJi±b_one_r~ram~- ~ame_:̀n~ -function i:s _ -+hen called. with i÷
+--- ar3ument_ John lns,de._-the rarr1n-fhes~- lr,1s results ,n ihe, 
+:-----i• fund-i'on-1eirzg execu-kd qnd 1rin-h~ -´_gree~.Qg mess~ e 
+=---1-" Hello, John l :__ 
+----...; 8·· z- _RettHO Si~km~rrl-
+._ 
+I 
+--1-i--Jll~rn ,shkmen~ in ~-\hon iG lised to -srecir\ -´ 
+----l_vo.\ue_1hoJ __ o func-hon ~ho(,lld re.furn- It allows˝ftlnc+i'on 10 
+--ii----
+11 il 
+lop~ri9hkc\¤lvithCu )i'o us , Co tr, 
+
+so 
+L--
+-+----=ue 
+Q! _nur.nheJs-Cn_urol,_1111~_,___; _ ______ _ 
+~ -
+-+--s_um = oumi±nurn,..__· ____________ --
+6') 
+__ 
+...__ __________¡
+. ____
+_ lfie_tehun_s6km_enLa.llei4S_fan..cli 00_10 __ b¨ ~ore,_ ve rso.-H \ ~ 
+t-----___,~ _ 1ro-'ltdi03_a_w_~_ta_ Q)JnmJ!nlaJ.c__ resLL\h __ oLdctk ba.c\_~_ 1:0 __ _ 
+_ ----'c~\\\Dj_ CO_~ · 
+____ _
+--= ~---8.'_1:LScoFe-~ )/qriob\eG 
+__ ______ _¦ _ _. 
+------ --------- --
+--
+--
+-·••-· __ 
+Jfe _\.3cope- 0Lo.._ve1riabl¿__ Ln. f~+hon refer6 tQ -!:÷__ 
+_ t ~ 
+( on_ 0 F_ Q _ f to j IO. IYL uJ here :!he, _ Vd nab le._ fa rero__g _n i ;.:J CAO J CO.I) .
+_____ oe_ct.cc.es.se.d·_ lt.de-krrn1ne.s _it,~_v,s1b1\i~ qrJ\+\-ime at. o 
+-·-·· variab\e_ within Q fm~ram_• ___¡ 
+__ . PjthDn h~ -tu]~ ~i~ ½f~ -ot: 
+vcttfqb\e 13cope : 
+`
+--
+-
+-
+`
+-
+-
+--
+-
+._. __ .. 1 · 6\oboJ .scope.!. Van'ctble~ c\e.t,nd au+.sid~ o~ q ~ "f1'1c~'cn or 
+-
+̃rfqhlJ¤lVi-!hCt1n'ollS•(oM 
+
+-
+--- --
+----------------- -
+- -------`
+. or cla~a~e._,g\oba.lsc.ar. 
+____ __ 
+------
+------
+-l · 
+CALS1Dpe, : VqrLr.tliJes__le~J~nside. ;iunc~o!L hqve_ ~oc.oJ -
+,_-~cof e.· ln~ate__o~s_sihl.LWilliinJ-hat_sr~if1c_-f~lnctl On . -
+__ ____._o_cal_yruiable.-s_hcwe a life.tirne,_lim\le.c)_1o_ -llie_duro.11 on _of _-lh¿
+___ -.£-unction cn\L.Dnc.e.Jbuunr.iio_n_comp\ e{e,~ _ &ec.LL4io r1, +he locct( _ 
+E 
+__ __.__vmiqb\ea Qre__ckshoye.d· 
+¦ 
+--- -
+-
+0 
+. J_e~--------
+or = .'.(O 
+=#= Local Varia.ble 
+e--
+-ff----f=--'-t..l..J...L.l...~.,,_,..,a \_ya ci # Ace eos i'l3 £fl ob a/ var( Qb I e, 
+l'-----fl--_rinlli_ca.1__v_a 0. 
+# Acce.'5&i']g [oca I Vq rt'q~[~----
+----fµ.Ll~ Euoctio 
+_ 
+fJiDW. glo.b.a.L_v_ar) # Acr.essi n__g 3/oJ,__g_J_'{aria.b/e.e_ ou+oid¨ i:b.e_ fu.nct(qf2. 
+- -· ruol (Jc.ca.L.vor.).lE Error: LQcctj_J/cm·able JS not qccessible, ou.-fc,·d~ _ 
+_
+__ .. -tbe_-fqnd-ion •____ 
+___ _ 
+_
+_ ____ 
+_ 
+-
+------ --
+- ______ _In +½,s. examp\e.,_3\060.\_v~r 1s ct._.3\aba..L_vcaiabl~
+---~n_b~cc.e.ss9:.i _from_bo+h Jn~ide.. and out\Side_ +he._ tL1nct(o11_ 
+-. ---.Joca.l_var_js_a. _ \oca.L va1iable,_1h~J 1-s on~ o..ece.&sib.lei_-lhe.._rn~ .... -
+- -_ _fundion_fun.c½'on~Jrjin--3 _tQ_ O.CCBS.s loca\_ vcr(__QU±sLd.ub~--Rm.di~ 
+. _______ \O\\\ result.-_Jn __ OJ) error __ bee.ca.use_ ,-h_is_ no+_ in -tne._sco1
+e.- _
+_ 
+̃r(gbkc\ b~ CoJeWithCmious• c~ll'\ 
+
+-
+. 3· t lnhodu~±io,1Ji,Jile Jnfutt oulput \ 
+--------
+-- --˚· --
+__...-:t
+------. -----l...L\e._jnpul+ou}p~t-:-lLj_Q)_te~ers_-toJhe, -rrocess -aF -
+-----~o.~dQk__from_an_d_wt1itD_B_dc,ih_1o_fil&s '.__ In_ p~-thon ,-_ -
+. f, le-YLulLows_yoLL±o_w_a1Lw i±b_e.<lern aLfr I es_ slurecL an ~ 
+¦,_youL caro.p-ukr 's d1:sh.:_lLei1_gblBS yau_lo_re.a.Ldctt~_from 
+_ _ f1~\es.+-wrile_dcitq_±o_:Hle.o ,_and- f e.r1'otm_variou'3 opera-hons ---
+,__oo_±b'-LU.-_____ ~---------·-· 
+£.foL~etlmmin_g_aoj_or,eratLol)S__oo_a_fde....,_ -you. .
+--~ ~e.d_±o_op_en_iU~±llo.n_ptovid as__±b e_bu i \l.--= in___} o E en_ CJ~ tll net -
+ion_±o_ope.o_fLle.s__JLto.kEG_:l-_w_o_a~ume.nts_;__-fhe file, __ nctme _ _
+r---~ OLf o.-lli )_illLc:UheJOo.d a:]Ee_moJ́sre.cij i (')3 ih e. f\1'1 t%¿
+`9 -open in_g _JM__ {i I e...,J> 11di _ 
+_gs___ve:i_c\ i ~ 
+' U,) HtiQ3 ' or Q rr.end i ~ 
+-----•··-c\a-k :_Aftt.Y _jOLL::tlrt!\SL_WOJ k'1~ .w'ith˜41le, ' it's essenb a.\ 
+-
+_______ tQ __ clos e. _ it _
+__ t16irJ.3 _the __ ~\ose.i) __ rt:e-thod . tc ~e:1.-se.. -4he ~km 
+_ __ .. teaou~ces ossotia.-t¯W\~ +he t\e · _ 
+_ 
+--------.. He~e·s _dh ~;Qmr~--oF -opehin-3 and clcisi03 u -file. foy -rea.di~ : 
+------- ~`-
+-
+~ ._==-======~=======+=====:;:::
+____ .. 
+___ File _= oren ( ''. exqmrle-txt '~ ,''y '
+1 # open ➔h~ fi'/e in rea mo ¿
+-------- ~.:: 
+__ -fi\~. -d-o~;cf-~;1~-~ +he fd~ 
+- --
+̃r~hletj bj Cociel~ithOn-i'ou_s-Ccrn 
+
+·I h 
+ii \H~ R1·,1,li I 111 tJl1, I l.111 I I Yl•j kid l i IM: 
+jl 
+l: , 
+Pg !hon provide..:i wrious rrn1.lhod o ·lo rectd and 
+:i un1le. do la ·lo -lex! ·frklS • 1-or rradin~ , ·lh e.. moGl common~y 
+'i us~d tnc.\hod kl I rc.ctd () ', which 
+Y1cccJ~ -I he en·hr~ 
+,
+1: con~tn·ls o~ f1'lc. o...s a t.S-!-ring, YoLI con aloo Ll~~ 'readlineD 
+!'. ·le t~a.d one \ine. a~ a ·lime. or ' rcQ.d/rne~ () ' ·Lo tea.cl all 
+'I \in ea and relurn elhem as a li-c~ · 
+:\ 
+1 70 wrik dcd a ·Lo˝-file, you can LI.SC. -Iha' wriLe.O'
+.1 rne.~hoq · 
+!! e>i-~rnplc ~ 
+,1 
+. ·' 
+In addition to -l<?.X l· -r,\es, p~\hch a\so alloU>S /OU.. 
+. ,: 10 woYk wi+h binQ~~ -n\es I ~uch Q\S 1'mq_9ts I au_d1·0 riles> 
+:, ot a~ o-1-her non- ·lext {ile.:i • l3incnq file~ conlo.ins tauJ 
+1, daio. 1ho.~ \'~ no-l ~umc.tn - re.~de\6\C: . \o re.a.J oY wtiLe 
+., bioarj -1-'i\e.-s I yol).. 1w.¯·Lo oren ·lhe.m in birn:1,1 mo~e.. 
+
+l___.-==ft== --
+..----tr--:------^--- -----------
+--tt--srec:jt~i11_9._' Yb_' for_ ~Q.d~ -or ~.wb ~_-for U)tJ'tinj ~-- ----~
+I 
+..----·^--IL 8.IT~Ji9J'Ltlqnd I 1n9cJ1;dil1; or et ctf ions _¡ 
+-- ir 
+Wh~ILUklrb~ _wifhii'b ,.+he~-q~ P~~ibih'~i~.: ~
+___ :_of-errors. , ~uch_a15 _-fl I e.no-L.:f'oun d ,.term iss ion d eh i ed , or d isk'.s -
+. fltl)_. Pjthon ___ excep±fon_b_andliflS _me.cban,\srr, __ allow~ jo~-to __
+_ 
+1 handJe._sllch_el'rl\15 _ _gta.c£bul~ · 
+_ ___ ----
+,---,.---~o_u_ca n_u_s_~ 
+e,__j-~-=-eX-_cepl ::.. fi·nctl~ _, block-~-
+----- --~o_co.+.cL<1.nUandl Le\:tef"-°n-s..:...ln.....::lh.e._lq1Se_o F-f 
+LI¨.ope.¥at1ons
+·-----;-1--l::s___Q_::p.1iL rmd:i.c:.e._--!o~tai ~ L _fi'Je,_opetq~'o ns . i n,s i ~ e.. CL 
+-----~~~Joru.hd.Jia n d le th 
+p:tl.Q.hs_m_-!:he._' exc~block · 
+__ 
+lE_LJ(na.J~_'.__hl~~,lJs_us_~_o_ensLIJi:_trlCtt_ib¨f1' I e _ I :S_ rrore~ -
+____ clos.e..cl.1-ae.b_if_an_e~cep±i.QtLo_ccuJ'5 · 
+--·· ....
+1----------------------------
+__ 
+E_'Xct_m_r-,e '. 
+_____ ---·
+-- ··-;::::==;:::::================~ 
+-- --~H-:----------.--------~-
+- --˚ ~File. =_opgnJ~qmrle:hl: Ii ' 1' r'D----
+- __ __ :tt=-J?erform_operq,hQns an +ne file 
+__ 
+__ ^
+--
+_ ex-cept _ .ID E-rro r : 
+__ _ 
+˚
+. prin~ ~ .An_ frror_Qcu1red~) ____ _ 
+· :. _!in~t~t~~el) # E~~~~ -lh; file. 1S-dosed , eve; it r:1ri 
+__ . ______ e.xcep·ho n_ OQllYS · 
+~ 
+Copyt~hled¤l"liHlurioUs•×
+
+I' 
+/ 
+:= ~]~o-~o~ect·:· orienied 
+_: 
+:_:_ ~==era-... -,.r~ l-r\q·n-~:(00P)~-= 
+.1
+,--
+. ~u-u1u.u I a __ 
+˚·, 
+J:__ ___ -
+-
+JJ.QJ Inhudu@;oo jp O.OJJ_ib_l;hlih;-
+· - · 
+·I 
+I 
+- A_c\aas___is_ct_b\uerJ_!n:Loc__~e,rr,plctte_-for_cxe.a_~~-
+r------
+__._,~C,b_Jl_def 1:n.e.s_±be_ p-rop_Qdf ~ (a-ttd b utcB )_a nd_behav iors ____ _ 
+oo)_±bo}_o~·ects_cf_t-110.t_dqoo_ wil\_~ov~a~·ed-
+r----......-· ..L...·s,.,'--'-A-Ja n Jn.shru:.Lllf_i:\qs.s_· -------------..!
+-
+~-¼---___,__\.Q~s Ca · ~-------------1-
+·--,-,.--t----"le.E 
+in.iW_selE , brQnd_JnQdet)_: ____ _ 
+Co~ r,l9hkd bJ CodeW i-lh Curi ou_s,×
+
+___ . ____ _.n ~4tt10JL_Q_c_ondn1ct0L ia o-0Re.~1~f-~eih~d--
+1---- -_±bd_i:s_au.ioJna±irn \Ly __ co.\\ e..d_wh e.tLoJ) _o ~ 
+~ tt- is cre.cd-e.J . 
+_____ _LLI~S-llS e.d__n)_f_oi±1E:J_L~Libe_ 0~€.c±~s - ~itfiblJ..bs • Jn~ 
+________ conshud-ot-_me1bod_ Ls_norne.ci_' __ in'rt __ ()' · 
+\ 
+A_deistructor_is_ another_ ~~e_d o.\ methoq 
+-
+-~~-~ ~H,ctt _1:s _ caHe.cL wheh _oh o~·~J i's ~ ~olA+ -t:o be 
+. de.drnxe,d:_ ot -_3C1rb~~ Clll\e.c~ · \!\ \~-'than. ´ ddl\lc:lar 
+___ tnet'n act_ l\3 __ named _ ~ _ de\ __ 0 . 
+16l• ~-- \nheti-bnc¿CAnd Tul~mox F'7iem : 
+-•-
+- · --· \n\ieri~nce,_io˝rne.chctni-sm in oo~ +ha.t 
+o.\\ow>S 
+Q c\.a.s-s {o 1ntlenl:- rior,t-lie.s ctn~ 1Y1et\io~ furn 
+_ OJ)o-thex c:bss • me. da.ss -th0-t i~ ihheril:¯from is cCA.lled 
+
+i s4re1cbss or rl'e.nl dttas I cmd 4he closs ·lhal: inherib 
+!
+1 is ca\led 1he subclass or child cle1cs . In P~t~hon, o m1bcl~s:, 
+!· con override or ex-lend -/÷-funcl10ncdi½ er -\÷suEerc/ctss 
+:! 
+Po~roorph1'srn is -´ obili{j o"f qn o~ecf -lo 
+'.: {ale Qt) rn,a\,J forms, It allow-s o~eds of diFtetent c)q155es 
+ti to be +rea.+af as O~ecb or a common -supetclciss ' 
+~_Io · <> E ncr1 psu h lion _g nd Jhl a I lid Ing_ 
+--
+I 
+. - -- -
+l . 
+Encqpsul~+ion is the bL1ndlin9 oF d~~°' ( attributes) 
+~1 .and meA-hocis ( fuYJc.ti'on-s) with'in˝clqss ·1t proviqe-s.˜UJJ.j 
+:1 -lo O~Qnhce code ond qo.,tQ into lo31co.l uoik , · promotl~ ~e, 
+.. rr1a.in~°'ina.bili~ qnd t'€U6'Qbi li!j · Ix:1.t·C\ hid i~ ts q spe.ci~1c ospeJ 
+!I oF enmpsuloJion whe1-e. cla.ss 0Jty1buk~ q~e. Kept pHv°'k) 
+1 
+1j te~~·c~~ . ditec~ .occe&S from ou~1'de.. fhe_ da~-in,s f'romo~ 
+:
+1 
+-~ mformo.t1on hid IY)j o.nd d~t<A 111+~ nt~ · 
+" Exqmr\e: 
+_ 
+ls===---=====================r 
+I c\Qss Ba.n kAccolln _'. 
+deF _Jnit __ L 
+oel F, ace-no): 
+sel~·-- acc_no ~ oa:_ no 
+QeF 3e~-acc_no(selt'): 
+retutn .sel~ . __ acc_no 
+_ 
+~ 
+a~count = BanKA<roLint (''l3456 '~ 
+, print( account. 3et_ occ_no (~ 
+rr\n-\:( account. -- Qet-no) 
+
+6i 
+~=tr==-- --
+11 
+-
+----
+˚--- --
+~
+o~G-11elh.ol o~enid in3 a n_J OvedoQ.d ill§_ 
+-- -----
+----
+, 
+,l".le:lhad_overridi~ _occurs_Wheo a _subclass -pr;vide.s -
+_.-----1±s_own_1.mp\emenk~·on__oF _a_me+hod ioheriled_from _-{-÷
+~~ pe.tdo.ss.J:') e\-li oLo_veJ\o a.d in_g j nvo \ve-s_d efi'n i!!_(J multi pie. _mel hods -
+__ wdl±h e_oa m 
+UlQ m e-1uLd i ITete tJL p,:i rdm J rs _ 
+w if hi n_ a ol q,g& `-
+- -
+~ ~~1:t'.~m~;:.__:__~ _¡ 
+---::_---'~b_(selfl_:_! ________ _ 
+--P-rint_(~cg Lc.uldi _q rtiJ __ 
+· clctss inheri-le 
+a ~ha e,, 
+---
+clqasf RectqJIB\e~~: 
+_
+--+- e Ql_gg_l&_eU~±b w1d+h): 
+_____ _
+i.-----;---1....,__,nl.j..U,·o±-+-('-=-' eq.:.!.!.::
+lc=uJd]j::'.l!\..J·-~ 
+rec~rale. qreg :_,~jthl..width) _ ____ 
+-
+re_c ~fe - Rec.tan_gle(J _¡ 
+recta-Oj}e • 
+C1 rectC Lt ,5) 
+-------------------
+-
+-
+·--·--- --- ----------
+
+litttiJllli~==-··˚ =-._:_-__ 
+-
+--
+I 11 ·R &c:erHon bandl':!3 me.cb9nistn : 
+
+.--tt-~C~ . '.cn_-h\pBl_in...sep1qle._exc_ epl:.J::l.ocks ,.yo~f-~=
+1 
+e.~e_snec.1- _Lc_qc.froris_±o __ ~e_tctken_fot_ eQch-~ _F.e.-0 
+---_
+----t+-"-'-'-cep-uo . e_cr.der_oL-the_exceeLhlocks_ J'.:L Jm 10 r½ nt_ 
+--~:i-o.J __ eru:a_u.~e._-fu_e._£td:_1J1cttchi~ __ exce.f b'on_ block ~ e.xec.Uffi ·- -
+- --
+------------ -- --
+_.-----+[ 11·.1 . Q1sJom · &cep±io n.s 
+-`
+------
+I · 5 Error q;;J Ii 23 iifmtgaJ.re : 
+___ ]oc...,____._p_~thon,_-\hetLa[e_3e.\Lete1Le. ttox_ h and \i~ _&if~ i ~~ ~ 
+-·· ____ 70L1_cdn_et11p-loJ- '· 
+____¦_ 
+-
+.. --1======;:====F===============t 
+_____ S:trQ _~ie_s ¦______̀)€.Sc.Yifb'on __ _ 
+·· -
+---------- -· 
+-
+-
+_ --· _ Lo_gg in_g _ __, ~use._o_Jo_ggi~ .frctmewatk 1 .su.ch 08 -\-he, 
+---·· __¦ _ ̀03.9; ~ mod út'n ~j-\-'no n , ta re.c.o rd 
+Grace.fu \ 
+d~rad ci.+i on 
+an 
+fro.ck eifoflS · 
+• lrnple.ment fallbctck mechan1:Sms or- d 
+al\irna.~ve pq+h& ro handle. erro~ ~n 
+ow 
+ro rbm 
+r e etll-\ion 
+Copg119nte 
+6~ CodeW ithCun
+1
+0ll~×
+
+sir a ie_g, e.s 
+. ]esc.tirtion 
+Re\rj mechanism lrnrilemenl l~Tiic -1:o au-bma-limlli tetr!J 
+fa1 led opera ions· 
+.. 
+!:tror rerdi~ Noti~ users, r 
+udmioidrct+ors, 
+-
+or re\evctnt 
+keholders about error-S - •
+- --·- . 
+.:thro49h. o.fyroftlak. channekl · 
+..... 
+-
+---
+- . 
+Gracef,\ _ _ Grqc+.l -l:etminct-l:ion. ensures d~ - -- -
+lerm,nution 
+_infe.9t1 ~ ---and avoicb_ leav i f23 re.sou rce--s -
+. - -
+-
+`
+in .an incosshskn+ __ sta.k. __ --
+` -
+------
+·• 
+- -- --
+-
+- ---·-----------
+- ··--
+- -----
+.. - --- --- ---
+-
+-- --·---------------
+I 
+,. 
+! 
+I 
+I 
+·1 
+----------------
+(op~,,.ght-cd¤W,thCuri'ou.s 
+I×
+
+-r--9---r--~,- f 
+r-,-
+r^ r•-•-
+r 
+-
+1 
+I 
+r 
+-
+1Q: ·. id'lcthc¯Dgtct .Ofrucfutes 
+. 
+.---- List Comrrehsion '. -
+-
+--i----=-------:::r-------------
+_--4Jlli..robrs = [1, g,3 ,lj, sJI---------- _____ _ 
+--+~eY.er.L_h.UmheJ~ = [x_fu.UUa_nlAtnbe.t.s (t _2L'L·_ -<._- -_2.] _ 
+--j/J~
+io.l{_e_v_en oua1be.rs)_:;9"_o~-lrM : [{Ll.f_] ______ -
+_
+--+------· 
+·------- -------
+
+Dote:---
+15 
+Exo 
+\e.: 
+5 
+' 
+II : 5Lf 
+. 
+. 
+. 
+. 
+
+Oot,i : 
+1 va\u¿
+1 
+e: 
+~ u.~ in ikah)e.., forrn 
+15 
+Cop4y(q h (aj rn 
+
+---- __ .,.
+---
+---t----l-l~~....A..;2_-?-~~!...!.....=i.!:~=----L!....l 
+~,:C..ll=-.::==-<--.._,_._~ . .i.-.:Fo=--
+-~
+1• f---lc-'===r--:------J..!...l--L..LU..,,_._-==-i,t----f-!~~~---1.!.!...l.~~...u~~=ch,_w~e-~-
+r ab -llie '5 
+r, 
+on 
+e en+ t 
+-~2•·--~-.._---r----------t-----1r----'"'~s.beL-,n-----;
+^+----+-------;~ ~-~~-kc_k_. ~
+E 
+3~ 
+6 
+COP\lri~h+
+e.W db{u~o LtS .×
+
+----
+- -` - -
+E01--o~ e;~lion __ -______ ¡ ____ -
+----
+·--------==~ -&..::CD;;;...i.- -
+-\e 
+® 
+1) 
+25 
+. 
+. 
+. 
+. 
+. 
+c oP u..,, ra tJ..<nl() ,,.lo tJ,·lhr.."-:.... •. ,., r.---
+
+, 
+' 
+·d' 
+I 
+'(O\ 
+I 
+Ya 
+CoP.~riitb 
+Ii''" 
+t 
+, 
+, 
+.. .,. 
+, 
+iihCUeioLt~ · Carr, 
+
+D1t11: _____ -
+/~ --'f era.+JonUn__fji\ioo_:_ _________ 
+-_--_-
+_, 
+----·-
+7:1==-------------------
+---
+25 
+
+0'l'' 
+I 
+• 
+f 
+f 
+' 
+' 
+:n 
+. 
+. 
+. 
+. 
+. 
+. 
+Cop4nghiQ Co PWi-lhu.mou.a. Com 
+
+I • 
+--
+• 
+I 
+
+Dole:--
+:,\e, 1 : l)~~t---tn.e_t:tlli'Jjj__:__ ________ -
+~--=----------------~
+~1. 
+Even-s =-
+l'J )educe, :-
+
+-
+
+Doti,· 
+-
+------- -- -
+-------
+-----
+--- ·I 
+:5 
+25 
+--+------------------------,
+
+D,11 • 
+~~~~.i:;,__---;--------------.--------...._
+' 
+--
+,_ 
+
+Oat,!: 
+-
+...
+-
+_e._..fi:le.s c.cttL b~,si ~<uinus ..mod es- ] i.l<.e ~J, - -
+_ 
+lUI.iie__~~ 
+· }Ue_fu_lLQW ~ 
+re__:lhe__de.6 iJs a}x:iuf _ qc< es.s -
+~ ~de ±<Lof ~Ue.-
+-
+.. 
+\~- -~-,----------------~ 
+J=====4========~=====r====F' 
+t-+-----,-.J.J,,.__l,~h.i___l_l...l.l«_jl.L.lL.__llJ_J~~~_u.,~'--· _._._.e__ tio~-~
+..J--------1~~~~~1.lq...:._.l.lli:,._.LJ.ll;.,,_~L.'jt-de-fau1l-_
+,.: 
+-
+__j_-----+-..µ.u:._--11.!S~~,J__!:j:~~il__.l.lil.,_~~~-i~ 
+e_
+5 
+W 
+\ D 1l)'1N 
+
+,, I 
+J---.-~-__,__~---,......----,...----..-..,.--.---.,----D-r--ar<? ....,.-----,-----:-
+·-~ -~- --
+--------
+/ Jil~ -Qf ;(~~le.-hi" () 
+/ .J~-~l'e_r t< ~ 
+-
+,- ------------
+-,:--rn nl: ( '' Iile:.. is Qj'@--""'-=e.J½,~'----------_
+~tr-u.l .· 
+<c\qss - ' io . 
+'le is ore.ned 
+· c os~J 
+( 
+·p 
+p 
+wrth one at ±be. :fu\\oL 
+access roe 
+( opLfriahJfcJCc pL,JJhCr17r7 fl1e,~ ,(l\wi 
+
+Oot,,. 
+
+Dote: -
+-
+-
+· 
+-----·
+I f=?C:Q/)) le. 1: 
+
+---
+-
+--
+l 
+
+fl 11 • 
+I 
+{ 
+• 
+f 
+cl "~j i,1q !h C. Cltrr~h I t\l~il,1 ~ •J J, r~, / 0lf 
+. ,; 
+1lie, chd,rcJ mdhod 1:S . Used -1,o cha'('.)e -/he curren/ wo1k1j • 
+,. d,redoj -lo a -spe.,,J,¯d,re.clo~. 
+· ·
+llie. ~nlax -lti use. ·/he_ chdi1 CJ melhoJ 1~ 311,eh below· 
+~n~ax: 
+--~-_-_-_-_--
+_ 
+. 
+, chdit (" ne1.0-dirtck;j1 ---------~~-~ 
+__ J2ililin3 J1,f'c/;11 
+---
+& 
+• 
+~ 
+__ llie 1m\Jo'r (J ~eJ-hcJ is _4se_J :lo de/;,/;__ -/h~ ,sF,i);c dire.c~~ ·•
+~_., lfie ~nto.x -lo. .. tJ,Se. -/:he; _rmdi'r.CL_rne.l.hod .Is 3iv~11 belou.J 1 
+------------`---
+--
+Sjnf ctX: 
+~ 
+_Qi-irndif[di~c/;JH h_C!'!)^---
+=--- f,amflc. 
+---- -·- -
+--------·- --
+. i
+=---~o: 1h; new -dire;JoJ 
+_____ -_-_--` ~~
+__ , Ot rtn~ill "ditec/o~ nctrr1e) _ 
+_ __ 
+= 
+1 l))i// temove +hu e,;J,·J_d1~a~g-;---- ~-~-=-:--
+. ' (0~1J,}1:c,hi(J'rn,l,Jd11cn.~;~,o~ '~M 
+. 
+-
+
+csy. writer - Wri.k :lbe dctl-a :ta a C6tll¿
+.. 
+J • 
+
+[J ,,,, 
+' 
+" 
+' 
+, 
+' 
+, 
+' -, 
+15 · Re,5tile1r txrre..ss~ns 
+/~> I Jnlror UC 10n · CJ t('.< Ld~r- [x ~e,.--:.~io-n 
+--
+-
+' ' 
+A, ~~ulc.1r ~ftBSSicn _ _is _-Cf _s~-1- nf- ~hctracle.rs ·..:i ic: 
+--- hL9h~ sre.cial1~~ ~n-\Wh~t_we..can .Lise.. tQ __ fi'nd or . ma-kb.- i 
+--:/.- othet c~aracter.s or 3roups_ot __ chcJJctde.rs_Jn__.sho4-1 ~u.lctX--~ 
+~-- exfress1on.s , Cl R~ex._, dtt_widejj_ulSe.~ Jn_:lbe_UNIX.u.>cv [J _ 
+. ~ 
+,., -
+--^- ------- --
+:=- .JmrJ 1+ 4he r~ .Modul 
+...-- · :#-imr.o1+ina ~ ~..mD.d~~'-----------~ 
+---- . + --.J 
+_̀mfof 
+J¿__ ---------------:-
+1'# 
+---
+- -
+' 
+== llie,-re-m oduJe,_j~oy ves ::fulLsufF ~u.la 
+I expte.-
+___,... 5S Ions --or - P 
+e.ar L-6±.j~~d.u_te.,_Jttis e.s 4ne_J:"€ .. _et(Qt __ 
+__ _ex~e.r· 
+on _wbe.n e>Jeit_ Q.~tx.01-_c1c®-s__w hJe, i mriem_en:lu~-~ 
+__ _ USI r1j ct. ~LJ-1 Cl Y----.€)(rtt&SI . ............_ _________ -.-
+~ 
+t 
+= 
+~:"1~la:ch~r;:;-rJ~r:LoL8pe.cio.\ cbqrade1,c 
+------
+-,-
+= _: :Dii _.: JLma.-1-ches__~...di_qr~r-s.~k...n.ew Ii n e, 
+__ .. _ __ 
+chora..ckr __________ ~-,--
+- _,. A _ CQtel- c Jl- .lS_used...:h.mo.hb.Jhe7Jktn...hc,rnJ÷&br+ _ 
+-- __ . 
+__ o¼_-lhL~~--(~tgrh_JJ1H_b) 
+--
+$ no\Jqr.:.. ll makhes::\-be__en..d_~_-:!b_e._~_b-~futB__i÷netil 
+----
+__ 
+_ _____ _.\ine.~harqcbl~s_wlt~-------
+-
+-
+t __ Ask1 isk - \Lma.kbes .zero m rni:,te._ocr.UJ Mees ,__Q,_pJl-ey_lL:. 
+- ·- + f lu.s ___ -:__J±̀:S _u\5~he.n..~w~n.l D..f ~t9 __ m~
+-
+- _____ __le.q'5i_ __ O\l~----------·----
+-
+~. ~u.~-s~i.on rnotk:: .LL..mddi~etQ..g'( __ on~_o_<:UL~-~ - ~-
+-
+---- ~ 
+r-~rP · ¶ ¶ ¶ 
+co,.,lJ~1°cj h-1 Tc0r,. J ~,J ,, t h<(J.) 1nu8. r 
+("I fY7 
+
+o,,,!. -`-
+~UAJ_~~.UU:!,J____i..u.J..U:~~~-L-:-=+,uJ~~~-~ chamder_~ 
+. 
+25 
+· 
+ht G.ceWithCu~-i'cws·Ce 171 
+(opLf)fo 
+
+D.:il'? 
+-
+----
+/ 
+---
+~--.-:--------^---
+-eomri le~ed :lo :!urn a lijLll~_qjkrn_io±o_a1:--°~¯_ _:--
+/ -
+of Cl t~u.lg1 e><rressian :lbcJ 'fYJllt be, usd.J?-a_fll,Ull:_ 
+· / _ 
+b~r of WO'f'- for mc,.4cbi~ pa:lferns 11'.L(uSk.j-'---
+,,, , segrcb - ll: 10 us_ed to £ind -!be. :flh~ oautence ai a c~r:e.'L--. 
+r 
+I 
+' 
+s · 
+. 
+
+- ·
+( 
+16 · Web Develor-menf -With P~thon 
+-- -
+I G I In.\ r o,I ud I on -fo_We6-deYekr.men±.____ 
+-
+- .
+~ - . :-- Web develormenLilllLOlws creo..kj-web5rle.s_ a~d (l)eb -
+_ arf \~~ns_:H1Q+ __ can._be-°la:~_seLo~r :!÷in.-kmeL __ Jhese_ - -
+_____ _ a f\l1-cnl-i ~Uoro t1 e, 
+0 
+.s-6:l:iC-W ehsi...-ks_-b:i _CQJllf ill<, 
+> _d natni.L__LLILr~-3 + . ~~d1 onc;k1 e.s-.
+" jlhruu ~jJ°f.91 . ~o ~. ill~11!' ~y tU:Lde~rPL=. 
+_-1--',,-u..J-d.UL: 
+,mRl,c l
+7 _rmdol2t!Lt 
+n 
+w de,~~~ 
+eb Ftaooewodss and li~tiP8 avru15:hie.. for dmJ.or_gr,s·.!-' ----'-
+~ ~=enh ~ Web develof mend: • 
+IS 
+Froo±- end :DeveloF-11'.lf.1]:l: 
+DOI' s : u ranas 
+CU) 
+IJJOJ~ li'ke reac+ 
+kt.~d Vne .,Js are ofko used ±-o s&eam/,ne, fion-1--
+- -
+fniUe.JIQl°f~m ......... ~_.._.._· _¡ 
+. 
+. 
+. 
+. 
+. 
+. 
+If\ 
+I 
+I 
+II 
+CoP:.tri:il. o CocAe..,-. ·t rtt,i',.,..t.5 -C, • 
+
+D ,1., 
+p 
+cal (Hrrg) IS ±he, fuu.lli ~~ 
+b , We6-d.ex.eJ.ruoLt:&~-u.c~.J-\,L_n
+_-LJ;lQ±Q._mlffiD?LLill.JJ:nllil.ll__!w.L~L-UY...:~s~w~eJI 
+
+Date :
+
+—————
+
+nur Web dbplicanon
+
+. ,
+Ou , @enalela) od
+0 i)
+21 You Nosen Pumon tramework Nabraduurselan Nang ala
+
+Arite me, Seyvey- side |pai 16 Cn abpi;
+. vuUte
+PAUE and _intero WIN ‘
+
+Udit Hd
+
+hs
+
+4: Database eq FAT IC
+
+x p ' i 2 FO 0 d
+—__s | 40 ele CcOmOn feduire GATA STOrag CeEsIan AGTADGSe
+' . ‘
+chema and intedrose tN YOu packehc OAC»
+
+( ie |
+
+Testing’
+
+Sel yout ath applet ee, indlibns
+mere anel_is eo. ab ieee a a | mit
+
+ie
+
+ee
+
+oplclion do a uch n tom wich sower 1 cloud hosting...
+it_accessible. +o users on the internet:
+
+_|i6:2- Building _si Ae. Heb apolicstions with Flask or Dyango._.
+a in aan a som | ye |
+
+~Tpeploy your web.
+
+psy
+
+«| Buildin: -Simple._wieb_ap |
+ders: anding ´ bi
+
+Yamewoy
+
+ks and _h
+
+~ | choice for sma
+
+—|Bo ic Coneepls cs te a
+
+x ROU ' as Sn
+
+—.
+
+baal
+
+——
+
+™ Flask uses ‘You iNg_36 maP
+
+!
+Data :
+
+tos y-ahch Slo cu ade a all PRL
+
+Hom Futhon code: You Can use cies, Sete: aa,
+Tender Gunam) ont in_HIM ymplares ._ |] sepreaien ak
+Concey nh, Nakes | eqgsie) to mM M an OU OC ample: hacia’
+
+rom flask inport Flask , rendetlemplale de
+| p= Pigs (homie...) a ae
+
+toe
+
+ro)
+3
+
+a
+‘e 4
+‘2 = O 2
+} POUOSOPN U
+. ‘
+zi buill ~ in- features . by el apy : l :
+9 muy es Or Comma VED GeVeIOD Nem OSH ats
+
+() nemicaton e@louelane in ACHO ONO
+
+» .
+MOsolnh nangiind -
+
+| ° , * . .
+— Qo G0, QA PprToIeEec me entre eb Abolcat oh nile an
+
+Opp | Gg (M00 laa Componen Nin the Prose -LDivanagp Project
+
+| HO | PATE Go
+“ TOV Uou O net Uj ango Droect Using oa ‘dia LOS
+
+la
+
+
+Date ; _
+
+5 a : eae: - «ss ees oe ae
+
+~
+
+wr ndo' talele A define A) p
+i) SYA ure OF OUY qTAa0oGaSs rOOLeS:
+«| ’}OaGe ote PUTMON er ‘ . ' é
+5 yi E 10104 NNne rom UiGndo-dqan:-Mode
+’ OG Ew s
+
+Te
+
+
+ro Gata dna
+
+Data 2 &
+
+! Data ana beans with the allechan of E1eEVaNn
+
+_dara. lhbs data can come tron dx1Ou OUrCe. Q
+dardogds es PYeaashnee AP OY Wed Scrapping - Puthon
+Con be USed TO Gutomate, data yenieva e ONG STOFe, _
+
+Or
+
+| values 4 ind involv Ke:
+Handling mIssi ng dat by Py hi — in values ox yemovin
+Se ia = | ae
+
+«| ~Covvecti qa gata entry ero)
+|~ tandaxdi iV Gra sOsuMn
+
+= D F . ' - ‘
+alela DIA GIA | é PONG O*Fe wit oli tieee Og Qayo
+t
+
+' ' » . ode
+Pdanind Que 0 NE} HeXxIbD anol addara maniPwotioan
+
+
+4 chatacterishiog and andesicnbiagal its chucture - key technig
+_|Wes include :
+
+| —}~Desuipive. Slalishics 4o eummarize data (eg mean, meds
++Variance)
+
+oa ~Dalq. visualization to create plots. and charts for initiod
+
+al Angi
+
+—-— Sere Data Anal Sis. (EDA) ms inves! iqale relationshi fe
+
+— —and_pattetns within rae
+
+__(=_librasies like Mat Notlity. - Seaboan_are essential for
+clea ing Viguodlxati ons, while Pandas. aids In. eS
+summdey._ sto oo J
+
+—_—-—
+
+Data fansFormalion :. se ae
+cam § Daza_may_ need, Jy be, yanalrmed ata emake i auilable
+f analisis - Trans-formatio ns_can_include : ;
+- = “2 cose new sails -orexhact
+meaningtu on _+rom_exi ng ones: _______
+«| - Normdlizano a seca ea Ateds ccodedcel-
+POS
+PP Neo8 odio waves il indica Ys hots
+~ Puthon” libraaias like Scikit—leasp and Pan as_praide
+[ss a data transfoxmotions
+
+Data Modeling Te See kel
+
+Nancammtesatnai tsps adi ici a +
+
+- Onee she ag cleared _and. repared ‘: modeling ni
+in be applied d to uncover. Camas. is
+
+«| Common._tasks include:
+7 ages to. andetend. -Wstonhips_behusen
+nada a on Ry I ED ee
+
+3 0) | ho ae
+
+arate eT ——
+— v t -— ; i ete ’ i 7 }
+
+—
+
+anes = classification. Sue ca! lsyaizng iii into. idasdes OS. ih ae
+__| = Clusteaing 40 -Gtoup_ similar
+
+—Time_ series qnalusis “ote del
+
+i
+
+one 41> Python obkers extensive, lib ies_For_machine. learning
+| ain se istical. modeling including Sakik-leaun stats”
+_——+—Models_and <TensorFlou _ SE oor
+
+nae Data Intes bey Interpretation —s
+
+q ee oe | cain
+
+x P a OTCOOX le
+CXP olla rOdu tex Sh aemoll \oxe NO if abel
+onate hartag data_analysis SE ee.
+
+Repoating and Viewalizetien: Cli KOON!
+
+ective, comm nication ‘naling
+
+sarap | edie. yeba and edlenta
+
+Mot cs [0 ronenotders: r Mon ibrarie@
+
+Automation nd Seong,
+
+wet = forlarge. dataseks OK repelitive tasks. , culomalion Is
+
+—_—
+
+Date : .
+
+—_~— .--
+
+cil Agena s_scip! ing 5 capabiis end, libtaries poy deta.
+
+alysis and —Manipulttion_ehable, -automation_als da a
+
+5
+
+plocessing_bip eine. ee a bans es
+
+20
+Keu Pooture olare » 6 as
+Avro
+i, ! ‘ 1 f
+NUM DYIMaTU ddta Spucure iS tne na ara
+25 -dimensiond! array): These anavs dre Nomodeheo
+
+ONS On Srore eleme TS @) ie ane QOre DE making
+
+eN) ean cier oy NUMeYicn compPudetion
+
+Ele oN -Wise 0, Operastions :
+ALUM or to pertarm element — WwW!
+Operations O Sed and
+
+LS am
+
+Aa slicing ond, indexing?
+
+ee
+
+——You_can_acress_and_mani los citic_elemen|
+Ale Substis_of anays_using indexing lg
+
+Sm er Cal _runcridhs !
+Numru Provides o vide Ande oh mathematical
++ Funclions inolading pasic antnmeH¢ linear alaeh a, stati
+
+| dha more:
+
+ntedratian with (Othe lib aries!
+
+Ex¢ OF NUME sole
+25
+
+Una
+
+Impox+ MPU as np
+
+
+Sone¸ «
+
+result = a+b. -
+tlle nftmean ay of ml i 5 es
+
+| 4F ‘Cee, Inga _Num Waway
+
+1 datq =p Panay (C1 SV. = (“$s Pe
+
+Ne
+
+ee EE
+
+__Yesult = data 4 ;
+a g
+
+f 5
+
+ Poadeasting Adding scale do an aay
+a ee |
+
+——<$<—< $$ _$$___—
+
+| wl Gnd_drray_operat ee ll ee
+
+—  ——— SSSSFSSSSSSSSSSSSSSsSSFFSsees
+==
+: : : : : - :
+-—| ~ . * “
+
+
+an es ee
+——— : 0 ee oe
+
+on Be aint a ee ee ee ee
+5 —Pandas_ is iso. powerful Python libiay fy data man
+x Piling H_inktoducess 4wo_primary ol dota
+
+PRE: fintosicoal_ ata) _and Datatame (for
+
+_—_——
+
+Be a
+
+7 " alr el exe! of Various pes. nling- name
+oe
+
+SD
+
+ms saves ho ae
+———
+
+an. Soc bd or
+
+3
+
+
+.
+’ ’
+
+’ r
+
+pO MI, Ae es
+
+; ; Positions
+
+| Fillered _ dala = dF Cdf [Age zits
+mi M 1 Soi ]
+= es "s > alee different Solltces can be merged
+Lor or joined Logelhes ising SQL - like ees
+
+_—+| merged_ df = pd. snare GE, df, on =! common. column’
+
+—e
+—
+
+a Analy | i |
+ais n oni has. ea gt Fa for dime. sailes
+_data, cocaine date and. yang
+
+cee pind
+: and rolling calculations «_
+
+Aag eqarion wand _( er «fae
+
+___ Panclas ‘clisiva menea mene. a
+Op otions _on_gouped Lag pe F
+
+saute Cortoaera Ys gory Dh L'value’] -mean( Be vincall
+
+a
+
+A
+
+ee. Mebotallifinas ppotts various _pl
+zz sol | cluding _ line_¢ las. As eae oe bar_ ‘ai —
+a <a charts —_
+
+een yeeet ten npeenetnesenseeeasipvessonestiineninsesmesinsessiensiis
+
+—
+
+—
+
+atplotlib allow OU TO ‘yeate multiple OTs
+
+itnin_o inale cl, is scch¸
+m a
+
+PAODOG :
+Ae
+
+Data Visualization with Seaboan.
+
+| ___ S@Btn sinicliPies the ccleemeeeieemylex arr cal
+Statistical. Fof_example
+
+“St Shs: ere
+
+
+—————— ~— — Date
+= 0 ee oa
+
+i ate ———
+‘ ~~ 0 cee pee ee
+
+are des gned ds
+
+= —tdishibulre and. pee = into data
+
+: ems
+
+. ; ie Beene as. S÷eo ae cee
+
+im S÷sek (shyle = = "whikegrid pel do
+BY me ore ea a
+mie — pol with Regressiog ling
+olen hl
+| LL
+
+ilies Tha ma mela a
+
+n1e¢
+on soe rates with Panda
+
+Da: a
+peas
+
+} '
+
+
+B Madina = and al
+
+:
+|
+
+Ig } Indr oduchion. do Machine lesining —
+
+| Machine. Learning com isa “abut trae
+gence (Al) that fouses on devel ing algorithms and model
+| capable of learning ftom data an
+
+| decisions ithe a bg -eaplicity_peagesammed.—__
+| = ‘sag fom Dl Dafa: ee
+me: algorithms learn_pal falcns cod_slaocige fom
+_ historical data - The more. "dalle. the ey have, the better
+they. _can ———e and_make. predictions on new,
+ata-
+
+|
+ir
+ot unseen _
+
+: Dy Reinforcement learning
+ot Supervised. _Leami
+_\%) mine’
+
+; ; ;
+i ;
+; i ; }
+;
+;
+. ———+9 = Es = -—-
+
+; : “Bei ___Learning_
+
+- ; Jn 1_1einforcement- learning .an -agent_leuns to '
+_| make uencas_of-decisions_i_an_envitonment_in_toaxi-
+
+= oe a reward si ts_commenly_used_in_game._pla
+ie ee robotics ,dnd erica er :.. of Ge
+
+i
+; i
+; PS
+Se, ee a oe ————
+'
+i '
+
+yperyis
+
+aon iar scene
+
+: : : : - =
+~
+ey
+
+Dote ;
+
+—,_
+a ee See¸ ee ins ae eet¸¸ ee¸
+
+———— ror
+
+lls edie Su upervised leavin heal ibihldrdllnnsise teei hed an
+—— Habeled _ data peer the in a data - paired with cores
+
+. {Pending seaget Jabels - a to_map. inputs t0_output-,
+
+® snaking it Suitable. for tasks _ like_classification and ´
+
+— Sgressions
+
+—
+
+dnsupeivised Jeg ining tissues Pita lee te
+‘ oo Unsupervis ec_leaning deals with unlabeled deta
+¥ ims to discover hidden patterns or shuctures in the date
+; fel ; ough_techniq ues_like_clusteringor_cimensionally
+
+plication OF Machine learning
+
+% —
+al — a and language,
+= Reanmender ik ms (e:4 movie. recommendation on
+Ff clive. analytics (¢-g, slock price forecasting)
+- Healthcare. di ayoctica, alain tae sal baal
+edical images) __ aso:
+
+{2 2:2 Using libraries like _scikit <learn and “Tensorflow: —
+
+on
+
+Machine Tencaeam learning ubrsgtne, . Bretiie. Kooks wand of
+- Frameworks +o mnie ´ despre
+
+=e; of ML_mmodels.__
+
+Date :
+anpaiebmaate 7
+
+- iy
+
+___| Two. widely used libraries ate ; acileit -learn and Tensof Flow
+el |
+
+eee ee
+
+= —~——This_ Python library is an_excellent choice. for pili,
+traditional machine lear ning 4ddsks. lt ofkers a vast aalle-
+at: on. of tools for data_preprocessing, _selection, mod
+‘Selection .and_evalulation: Sxkik -leain_sup ts various
+
+W TAL _algorithms making lo forall
+LOR aes perienced. data_scientishs-
+
+Datta Pieptacess ing: 7
+
+? Sie epededaee nal ou t0_clean_, pleptocess and
+
+ve..zero medn_dnd_unit variance. using th
+' SlandardScaley!.
+
+eginners—
+
+From_skleamn preprocessing import_standardScaler
+Scaler = standa (n° 2a
+| X-train—scaled_= Scaler: Fit_4ransform(.x_4rain)
+___|Mochine. Learning Models: ;
+ow ap ides a sariely_of- machine esting
+z algorithms like decision trees , oi age shines,
+il nied dnd_more -_ Foy -instance.,-you_ca create Q_sim ple.
+____| decision tree classifier:
+
+____| Fro _skleamn tree import DecisionTieeClassitier
+lee = Decision Tree Classifier () a
+
+—
+
+{SFA OC chain)
+
+i
+
+[iedel Euston
+
+ae
+
+dan alld da ecole get
+4 formance. of Your_models -You can calculate metrics like.
+| ccc pa ecision , recal - Score :
+
+te
+
+“J Scrn_shlena. aot ae
+“peped.= peli els)
+~Acalidc\} = acuitacl score (4 test, ¥_pred)
+
+| Newal Nelworks > danpmibeediie $26 tool SapeSib. ol
+
+| ___TensoyFlow_is kno
+| networks (CNNs) and recurrent neu-
+
+__| convolutional neura
+
+— + -——_—_.
+
+| import - LengarD gh See oe,
+
+————
+
+model = 4f- feos Sequenlal(L 4. keras ayers Dense
+i | (128, activation Hie, inp shape = (724,)),—
+
+
+~ eT a — =
+
+tF- keras lay ers -Diopout ( CC
+tas levers Deh 1o, activation = ‘softmax') J) seta
+
+——$_—_———
+
+ensorFl i phat gab as Salo
+aks using. various opk
+Silvis STOM,_ T aining 00
+
+PDOID me
+
+. % ‘
+AIDING:
+J
+
+s "
+°
+
+impo ensolFlow de Tom nsoltlou eal a =e Se a ee¸
+
+impo avers , datase
+“7% Lloaq the CIFAR-10 dalacel (x_tain Y_ tai
+
+IRGC) oatd Se ‘ iho 0 -load al.
+
+X tral Hon 5B='6 Xe: 55:0
+=| Model = aa awe ee (32, 3,3)
+H# compile th e@ ——* ee ce oe?
+
+ancl Tl ep omg Tine),
+
+
+{ &
+
+del -Fit (x train .¥-4 889 train 1, epochs. = 0 210, Validation data
+
+(x tel ni ac aha
+
+chon lris Flower pecies: i.
+Data ae
+
+os
+
+oe “0
+
+& o A]
+2. >
+K) e a
+O
+
+Datase} : os | use the fan
+
+W I hvan tee rit
+D nn Nsure. there dre, ha miss or ourlie
+P i Divic ne Os - is
+
+i
+
+(Z)
+ae
+[es
+
+zm shone : ag hl
+
+ing il Ci >edies) ie ion ttee. classifie ey.
+F = The algorithm ui leayn the patterns.
+etween oO eragan ‘bE species daing-teiting—
+
+
+eS ee ee
+
+| shep4. Evaluation:
+
+a — the 4esting dataset tn accons. s the madelis perform
+
+eee mehics like a accurac _ptecission , recall Land #1.
+Score. to. cn, how a the models cassfyjng,
+
+___|_ ins in a 50m
+
+hes el_is. = ond éualugled af can. be ised
+
+— bina 6 } iris flowers _when given new
+eureinahic. rs
+
+_
+—
+—
+_————-
+-_—
+_—-
+
+|seo6 Fine + tuning < oe
+
+Ndujuss by arameters 0 + the decision tree, like ´
+f mun de theo np
+
+se he mole Det Forman
+
+Saeed
+ree oq_dif erent _al gorithms _or_ensemble_methods
+om forest) | da ede i tha {they yeild _better results.
+
+a = =
+
+Ber iom_chlearn -ddlasels impotk loadainis
+Fom__sklearn.model_ selection import Haintest split
+from. _skleayn. tree, iim ott Decision TreeClassihier | —-
+
+From_sklearn- melbics | ane acufaey —seore
+
+tio ´ Aris. lsat
+
+TOD Pccncataies ot
+
+— etd
+ins = + load. i itis)
+| & = inte dale
+
+rrr ea lll
+
+Hts Hsplit the data into training_an ata_info training and testing sels
+| Xhain “lest jhe n_j=test =train dest _ split (x.y , test size
+
+[sea dina)
+
+HE Create a Decision Tree ascitic
+
+{CIF = DecisionTreeclassitiey)
+F Train the madel on the dining_data:
+SP ain ft)
+
+Se a a a
+
+=clft. X-te
+
+racy" accuaey)
+

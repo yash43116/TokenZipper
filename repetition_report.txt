@@ -1,0 +1,242 @@
+
+======================================================================
+DOCUMENT SUMMARY
+======================================================================
+Original characters: 37,566
+Extracted characters: 37,523
+Original tokens: 17,907
+Extracted tokens: 17,904
+Unique words: 2,952
+Total words: 6,978
+
+======================================================================
+REPEATED WORDS — TOP 100
+======================================================================
+_ | Frequency: 478 | Word tokens: 1 | Estimated saving: -968 | Forms: _ (478)
+i | Frequency: 249 | Word tokens: 1 | Estimated saving: -510 | Forms: i (120), I (129)
+e | Frequency: 215 | Word tokens: 1 | Estimated saving: -442 | Forms: E (15), e (200)
+1 | Frequency: 164 | Word tokens: 1 | Estimated saving: -341 | Forms: 1 (164)
+__ | Frequency: 164 | Word tokens: 1 | Estimated saving: -341 | Forms: __ (164)
+l | Frequency: 143 | Word tokens: 1 | Estimated saving: -298 | Forms: l (99), L (44)
+s | Frequency: 123 | Word tokens: 1 | Estimated saving: -258 | Forms: s (102), S (21)
+o | Frequency: 119 | Word tokens: 1 | Estimated saving: -250 | Forms: o (107), O (12)
+j | Frequency: 115 | Word tokens: 1 | Estimated saving: -242 | Forms: J (86), j (29)
+r | Frequency: 99 | Word tokens: 1 | Estimated saving: -210 | Forms: r (97), R (2)
+a | Frequency: 95 | Word tokens: 1 | Estimated saving: -202 | Forms: a (87), A (8)
+t | Frequency: 78 | Word tokens: 1 | Estimated saving: -168 | Forms: t (75), T (3)
+c | Frequency: 72 | Word tokens: 1 | Estimated saving: -156 | Forms: c (59), C (13)
+d | Frequency: 71 | Word tokens: 1 | Estimated saving: -154 | Forms: d (63), D (8)
+f | Frequency: 63 | Word tokens: 1 | Estimated saving: -138 | Forms: F (14), f (49)
+n | Frequency: 60 | Word tokens: 1 | Estimated saving: -132 | Forms: n (59), N (1)
+h | Frequency: 52 | Word tokens: 1 | Estimated saving: -116 | Forms: h (41), H (11)
+u | Frequency: 45 | Word tokens: 1 | Estimated saving: -102 | Forms: U (10), u (35)
+___ | Frequency: 45 | Word tokens: 1 | Estimated saving: -103 | Forms: ___ (45)
+in | Frequency: 44 | Word tokens: 1 | Estimated saving: -100 | Forms: in (36), In (8)
+the | Frequency: 39 | Word tokens: 1 | Estimated saving: -91 | Forms: the (37), The (2)
+b | Frequency: 37 | Word tokens: 1 | Estimated saving: -86 | Forms: b (35), B (2)
+q | Frequency: 36 | Word tokens: 1 | Estimated saving: -84 | Forms: q (14), Q (22)
+he | Frequency: 36 | Word tokens: 1 | Estimated saving: -85 | Forms: he (31), HE (1), He (4)
+____ | Frequency: 36 | Word tokens: 1 | Estimated saving: -85 | Forms: ____ (36)
+or | Frequency: 34 | Word tokens: 1 | Estimated saving: -81 | Forms: OR (4), or (30)
+is | Frequency: 28 | Word tokens: 1 | Estimated saving: -68 | Forms: is (20), Is (3), IS (5)
+p | Frequency: 25 | Word tokens: 1 | Estimated saving: -62 | Forms: p (19), P (6)
+_____ | Frequency: 25 | Word tokens: 1 | Estimated saving: -63 | Forms: _____ (25)
+to | Frequency: 24 | Word tokens: 1 | Estimated saving: -61 | Forms: to (24)
+3 | Frequency: 24 | Word tokens: 1 | Estimated saving: -61 | Forms: 3 (24)
+le | Frequency: 24 | Word tokens: 1 | Estimated saving: -61 | Forms: le (20), lE (2), LE (1), Le (1)
+on | Frequency: 23 | Word tokens: 1 | Estimated saving: -59 | Forms: on (22), On (1)
+0 | Frequency: 23 | Word tokens: 1 | Estimated saving: -59 | Forms: 0 (23)
+ll | Frequency: 22 | Word tokens: 1 | Estimated saving: -57 | Forms: LL (4), ll (10), lL (2), Ll (6)
+11 | Frequency: 21 | Word tokens: 1 | Estimated saving: -55 | Forms: 11 (21)
+of | Frequency: 20 | Word tokens: 1 | Estimated saving: -53 | Forms: of (15), oF (4), Of (1)
+lo | Frequency: 20 | Word tokens: 1 | Estimated saving: -53 | Forms: Lo (5), lo (14), lO (1)
+6 | Frequency: 20 | Word tokens: 1 | Estimated saving: -53 | Forms: 6 (20)
+re | Frequency: 18 | Word tokens: 1 | Estimated saving: -48 | Forms: re (16), Re (2)
+g | Frequency: 17 | Word tokens: 1 | Estimated saving: -46 | Forms: g (12), G (5)
+ii | Frequency: 17 | Word tokens: 1 | Estimated saving: -47 | Forms: II (5), Ii (6), ii (6)
+k | Frequency: 16 | Word tokens: 1 | Estimated saving: -44 | Forms: k (15), K (1)
+m | Frequency: 16 | Word tokens: 1 | Estimated saving: -44 | Forms: M (2), m (14)
+and | Frequency: 16 | Word tokens: 1 | Estimated saving: -45 | Forms: and (13), AND (3)
+5 | Frequency: 16 | Word tokens: 1 | Estimated saving: -45 | Forms: 5 (16)
+w | Frequency: 14 | Word tokens: 1 | Estimated saving: -40 | Forms: W (6), w (8)
+se | Frequency: 14 | Word tokens: 1 | Estimated saving: -41 | Forms: se (12), Se (2)
+e_ | Frequency: 13 | Word tokens: 2 | Estimated saving: -26 | Forms: e_ (13)
+be | Frequency: 13 | Word tokens: 1 | Estimated saving: -39 | Forms: be (13)
+no | Frequency: 12 | Word tokens: 1 | Estimated saving: -36 | Forms: no (11), No (1)
+if | Frequency: 12 | Word tokens: 1 | Estimated saving: -37 | Forms: if (10), iF (1), If (1)
+9 | Frequency: 12 | Word tokens: 1 | Estimated saving: -37 | Forms: 9 (12)
+cl | Frequency: 12 | Word tokens: 1 | Estimated saving: -37 | Forms: Cl (4), cl (4), cL (3), CL (1)
+com | Frequency: 11 | Word tokens: 1 | Estimated saving: -34 | Forms: Com (11)
+es | Frequency: 11 | Word tokens: 1 | Estimated saving: -35 | Forms: es (11)
+ex | Frequency: 11 | Word tokens: 1 | Estimated saving: -35 | Forms: EX (1), ex (9), eX (1)
+ct | Frequency: 11 | Word tokens: 1 | Estimated saving: -35 | Forms: ct (11)
+tt | Frequency: 10 | Word tokens: 1 | Estimated saving: -33 | Forms: tt (10)
+cop | Frequency: 10 | Word tokens: 1 | Estimated saving: -33 | Forms: Cop (7), COP (1), CoP (2)
+corn | Frequency: 10 | Word tokens: 1 | Estimated saving: -33 | Forms: Corn (10)
+it | Frequency: 10 | Word tokens: 1 | Estimated saving: -33 | Forms: It (5), it (4), IT (1)
+co | Frequency: 10 | Word tokens: 1 | Estimated saving: -33 | Forms: co (5), Co (4), CO (1)
+lj | Frequency: 10 | Word tokens: 1 | Estimated saving: -33 | Forms: Lj (2), LJ (4), lJ (3), lj (1)
+io | Frequency: 10 | Word tokens: 1 | Estimated saving: -33 | Forms: io (8), Io (1), IO (1)
+ou | Frequency: 10 | Word tokens: 1 | Estimated saving: -33 | Forms: ou (8), oU (1), OU (1)
+de | Frequency: 10 | Word tokens: 1 | Estimated saving: -33 | Forms: de (10)
+s_ | Frequency: 9 | Word tokens: 2 | Estimated saving: -22 | Forms: s_ (7), S_ (2)
+_________ | Frequency: 9 | Word tokens: 2 | Estimated saving: -23 | Forms: _________ (9)
+are | Frequency: 9 | Word tokens: 1 | Estimated saving: -31 | Forms: are (9)
+block | Frequency: 9 | Word tokens: 1 | Estimated saving: -31 | Forms: Block (2), block (7)
+ion | Frequency: 9 | Word tokens: 1 | Estimated saving: -31 | Forms: ion (9)
+______ | Frequency: 9 | Word tokens: 1 | Estimated saving: -31 | Forms: ______ (9)
+li | Frequency: 9 | Word tokens: 1 | Estimated saving: -31 | Forms: LI (3), li (6)
+lh | Frequency: 9 | Word tokens: 1 | Estimated saving: -31 | Forms: lh (9)
+file | Frequency: 8 | Word tokens: 1 | Estimated saving: -28 | Forms: file (6), File (2)
+an | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: an (8)
+by | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: by (8)
+ot | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: ot (7), Ot (1)
+tn | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: tn (5), Tn (3)
+ti | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: Ti (1), ti (7)
+code | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: code (8)
+7 | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: 7 (8)
+hon | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: hon (8)
+for | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: for (7), For (1)
+________ | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: ________ (8)
+rn | Frequency: 8 | Word tokens: 1 | Estimated saving: -29 | Forms: rn (8)
+ta | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: ta (7)
+not | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: Not (1), not (6)
+nt | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: nt (7)
+er | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: er (7)
+_j | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: _j (4), _J (3)
+lhe | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: lhe (7)
+ue | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: Ue (2), ue (5)
+il | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: il (5), IL (2)
+ch | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: ch (6), cH (1)
+10 | Frequency: 7 | Word tokens: 1 | Estimated saving: -27 | Forms: 10 (7)
+lq | Frequency: 6 | Word tokens: 2 | Estimated saving: -19 | Forms: LQ (4), lq (1), lQ (1)
+__________ | Frequency: 6 | Word tokens: 2 | Estimated saving: -20 | Forms: __________ (6)
+y | Frequency: 6 | Word tokens: 1 | Estimated saving: -24 | Forms: y (4), Y (2)
+
+======================================================================
+REPEATED PHRASES — TOP 100
+======================================================================
+__ _ _ _ | Words: 4 | Occurrences: 6 | Phrase tokens: 4 | Estimated saving: -10
+_ __ _ _ _ | Words: 5 | Occurrences: 3 | Phrase tokens: 5 | Estimated saving: -10
+_ __ 1 | Words: 3 | Occurrences: 4 | Phrase tokens: 4 | Estimated saving: -11
+_ _ _ __ | Words: 4 | Occurrences: 4 | Phrase tokens: 4 | Estimated saving: -11
+_ _ __ _ | Words: 4 | Occurrences: 4 | Phrase tokens: 4 | Estimated saving: -11
+_ _ _ _ | Words: 4 | Occurrences: 4 | Phrase tokens: 4 | Estimated saving: -11
+__ _ _ _ _ | Words: 5 | Occurrences: 3 | Phrase tokens: 5 | Estimated saving: -11
+_ _ __ _ _ _ | Words: 6 | Occurrences: 2 | Phrase tokens: 6 | Estimated saving: -11
+i i i i | Words: 4 | Occurrences: 3 | Phrase tokens: 4 | Estimated saving: -12
+_ __ _ _ | Words: 4 | Occurrences: 3 | Phrase tokens: 4 | Estimated saving: -12
+_ 1 1 | Words: 3 | Occurrences: 2 | Phrase tokens: 5 | Estimated saving: -12
+l 1 0 | Words: 3 | Occurrences: 2 | Phrase tokens: 5 | Estimated saving: -12
+_ _ __ _ _ | Words: 5 | Occurrences: 2 | Phrase tokens: 5 | Estimated saving: -12
+_ _ _ _ __ | Words: 5 | Occurrences: 2 | Phrase tokens: 5 | Estimated saving: -12
+__ _ _ _ _ __ | Words: 6 | Occurrences: 2 | Phrase tokens: 6 | Estimated saving: -12
+in puthan | Words: 2 | Occurrences: 2 | Phrase tokens: 4 | Estimated saving: -13
+f 1 e | Words: 3 | Occurrences: 2 | Phrase tokens: 4 | Estimated saving: -13
+_ i 1 | Words: 3 | Occurrences: 2 | Phrase tokens: 4 | Estimated saving: -13
+_ h e _ | Words: 4 | Occurrences: 2 | Phrase tokens: 4 | Estimated saving: -13
+_ _ _ ____ | Words: 4 | Occurrences: 2 | Phrase tokens: 4 | Estimated saving: -13
+_ _ _ | Words: 3 | Occurrences: 24 | Phrase tokens: 3 | Estimated saving: -14
+_ 1 | Words: 2 | Occurrences: 13 | Phrase tokens: 3 | Estimated saving: -14
+_ _ __ | Words: 3 | Occurrences: 13 | Phrase tokens: 3 | Estimated saving: -14
+e 1 | Words: 2 | Occurrences: 7 | Phrase tokens: 3 | Estimated saving: -14
+_ __ _ | Words: 3 | Occurrences: 7 | Phrase tokens: 3 | Estimated saving: -14
+t 1 | Words: 2 | Occurrences: 6 | Phrase tokens: 3 | Estimated saving: -14
+i 1 | Words: 2 | Occurrences: 6 | Phrase tokens: 3 | Estimated saving: -14
+j 1 | Words: 2 | Occurrences: 5 | Phrase tokens: 3 | Estimated saving: -14
+_ 0 | Words: 2 | Occurrences: 5 | Phrase tokens: 3 | Estimated saving: -14
+i i i | Words: 3 | Occurrences: 5 | Phrase tokens: 3 | Estimated saving: -14
+f 1 | Words: 2 | Occurrences: 4 | Phrase tokens: 3 | Estimated saving: -14
+_ 11 | Words: 2 | Occurrences: 4 | Phrase tokens: 3 | Estimated saving: -14
+_ ____ _ | Words: 3 | Occurrences: 4 | Phrase tokens: 3 | Estimated saving: -14
+c 1 | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+e s_ | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+c qss | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+e _j | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+l 1 | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+o 1 | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+r 1 | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+lq _ | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+p thon | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+_ _________ | Words: 2 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+_ _ ____ | Words: 3 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+b e _ | Words: 3 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+_ ___ _ | Words: 3 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+_ _ ___ | Words: 3 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+l r i | Words: 3 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+e _ _ | Words: 3 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+d _ _ | Words: 3 | Occurrences: 3 | Phrase tokens: 3 | Estimated saving: -14
+g 1 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+s fct | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ ________ | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+l 3 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+fct s | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+lne se | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+h 1 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+e 9 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_________ 1 | Words: 2 | Occurrences: 2 | Phrase tokens: 4 | Estimated saving: -14
+i 2 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+i 7 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+e 3 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+s 1 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+s _u | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+in 0 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+e_ fu | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+tq __ | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+d 1 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+e 0 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+i 5 | Words: 2 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+i e i | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+e d _ | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+j o f | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ _ f | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+u se d | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+s s n | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ he _ | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ h e | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+h e _ | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ ____ ___ | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ h _ | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ _ _____ | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+e s a | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+i e l | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ _ h | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+e s i | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+l l a | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+j l l | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+e _ i | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+t l l | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+n s i | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+r __ _ | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ if i | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ _____ _ | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+_ _ i | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+e j _ | Words: 3 | Occurrences: 2 | Phrase tokens: 3 | Estimated saving: -14
+__ t l l | Words: 4 | Occurrences: 2 | Phrase tokens: 4 | Estimated saving: -14
+__ _ _ | Words: 3 | Occurrences: 9 | Phrase tokens: 3 | Estimated saving: -15
+1 1 | Words: 2 | Occurrences: 8 | Phrase tokens: 3 | Estimated saving: -15
+__ 1 | Words: 2 | Occurrences: 6 | Phrase tokens: 3 | Estimated saving: -15
+
+======================================================================
+REPEATED SENTENCES
+======================================================================
+Occurrences: 2 | Tokens: 3 | - -- -
+Occurrences: 2 | Tokens: 3 | _ __ ..
+
+======================================================================
+REPEATED PARAGRAPHS
+======================================================================
+
+======================================================================
+POSSIBLE OCR VARIATIONS
+======================================================================
+
+======================================================================
+COMPRESSION CANDIDATE SUMMARY
+======================================================================
+Repeated word candidates: 487
+Potentially profitable words: 0
+Repeated phrase candidates: 457
+Potentially profitable phrases: 0
+
+NOTE: Savings are preliminary estimates. They use one sample replacement code and an estimated instruction overhead. They are not measured final savings.
